@@ -1,0 +1,10 @@
+# Obsidian workspace state (device-specific, not notes)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian caches
+.obsidian/plugins/obsidian-git/data.json
+
+# Windows
+Thumbs.db
+Desktop.ini
