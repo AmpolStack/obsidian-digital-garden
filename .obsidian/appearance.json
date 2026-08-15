@@ -1,0 +1,12 @@
+{
+  "accentColor": "#811fd1",
+  "cssTheme": "",
+  "baseFontSize": 20,
+  "baseFontSizeAction": true,
+  "theme": "obsidian",
+  "interfaceFontFamily": "",
+  "monospaceFontFamily": "FiraCode Nerd Font Mono",
+  "nativeMenus": false,
+  "showRibbon": true,
+  "showViewHeader": true
+}

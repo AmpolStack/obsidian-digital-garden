@@ -1,0 +1,20 @@
+{
+  "showInlineTitle": true,
+  "showLineNumber": true,
+  "vimMode": false,
+  "showIndentGuide": true,
+  "smartIndentList": true,
+  "alwaysUpdateLinks": true,
+  "readableLineLength": false,
+  "strictLineBreaks": false,
+  "propertiesInDocument": "visible",
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 85
+  },
+  "attachmentFolderPath": "005 - Images/Duplicados",
+  "showUnsupportedFiles": false
+}
