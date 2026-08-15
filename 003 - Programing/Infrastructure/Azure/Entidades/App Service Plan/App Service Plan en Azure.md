@@ -1,0 +1,2 @@
+Conjunto de recursos de cómputo (máquinas virtuales) dedicados para ejecutar tus aplicaciones web, funciones de Azure, o APIs, definiendo el sistema operativo (Windows/Linux), la región y el nivel de rendimiento (Gratis, Compartido, Básico, Estándar, Premium) que determina el costo y las características disponibles, permitiéndote escalar recursos según la demanda sin administrar la infraestructura subyacente ([[PaaS]])
+

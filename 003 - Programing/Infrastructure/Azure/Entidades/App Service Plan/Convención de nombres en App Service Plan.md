@@ -1,0 +1,2 @@
+- `plan-{proyecto}-{ambiente}` → `plan-ecommerce-prod` 
+- `asp-{proyecto}-{región}` → `asp-api-eastus`

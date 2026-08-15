@@ -1,0 +1,1 @@
+***Software as a Service*** es la entrega de un software terminado y tercerizado, en casos cómo por ejemplo *Office 365*, *Outlook*, *Teams*, donde el usuario únicamente hace uso de dicho software y no manipula directamente su naturaleza.

@@ -1,0 +1,1 @@
+Se refiere a un modelo en el cual se aloja físicamente dentro de las instalaciones de una empresa, y la misma se encarga de los aspectos relacionados a ella (soporte, redes, infraestructura...etc)

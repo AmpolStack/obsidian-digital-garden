@@ -1,0 +1,1 @@
+En sql con el objeto CHAR(60)
