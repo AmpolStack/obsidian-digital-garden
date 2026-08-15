@@ -1,5 +1,7 @@
 {
-  "hiddenProperties": [],
+  "hiddenProperties": [
+    "cover"
+  ],
   "propertyPillColors": {},
   "propertyLongtextColors": {},
   "tagColors": {},
@@ -20,6 +22,7 @@
   "coverDefaultWidth2": 250,
   "coverDefaultWidth3": 300,
   "coverMaxHeight": 500,
+  "coverMaxHeightTopBottom": 400,
   "coverVerticalWidth": 200,
   "coverHorizontalWidth": 300,
   "coverSquareWidth": 250,
@@ -40,6 +43,7 @@
   "showColorSettings": false,
   "showTextColorSettings": false,
   "showHiddenSettings": false,
+  "showHiddenEmptySettings": false,
   "iconsFolder": "",
   "iconSize": 70,
   "iconTopMargin": 70,
@@ -113,5 +117,11 @@
   "iconInTitle": false,
   "titleIconSize": 30,
   "titleTextIconMatchTitleSize": true,
-  "imageLinkFormat": "link"
+  "imageLinkFormat": "link",
+  "hideMetadataContainerIfAllPropertiesHiddenEditing": false,
+  "hideMetadataContainerIfAllPropertiesHiddenReading": false,
+  "autoHidePropertiesWithBanner": false,
+  "hideCoverCollapsed": false,
+  "hidePropTitle": false,
+  "hideAddPropertyButton": false
 }

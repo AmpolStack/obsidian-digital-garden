@@ -1,8 +1,9 @@
 ---
-cover: "[[Captura de pantalla 2025-04-01 124312.png]]"
+banner: "[[Captura de pantalla 2025-04-01 124312.png]]"
+author: Heyther
+github: github.com/AmpolStack
 ---
-
-# 🌱 Digital Garden
+# digital_garden
 
 Mapa general del vault.
 
