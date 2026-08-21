@@ -34,7 +34,8 @@
       "unsynced": [
         "ba8278e6459cea67",
         "c4f639218dabe5ee"
-      ]
+      ],
+      "color": "yellow"
     },
     "001 - Personal/Daily.md": {
       "icon": "lucide-person-standing"
@@ -44,14 +45,16 @@
       "unsynced": [
         "ba8278e6459cea67",
         "c4f639218dabe5ee"
-      ]
+      ],
+      "color": "red"
     },
     "003 - Programing": {
       "icon": "remix-CodeBoxFill",
       "unsynced": [
         "ba8278e6459cea67",
         "c4f639218dabe5ee"
-      ]
+      ],
+      "color": "purple"
     },
     "003 - Programing/Backend": {
       "icon": "lucide-grab",
@@ -104,7 +107,8 @@
       "unsynced": [
         "ba8278e6459cea67",
         "c4f639218dabe5ee"
-      ]
+      ],
+      "color": "green"
     },
     "005 - Images": {
       "icon": "lucide-image",

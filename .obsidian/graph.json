@@ -1,9 +1,9 @@
 {
   "collapse-filter": false,
   "search": "",
-  "showTags": false,
+  "showTags": true,
   "showAttachments": false,
-  "hideUnresolved": false,
+  "hideUnresolved": true,
   "showOrphans": true,
   "collapse-color-groups": false,
   "colorGroups": [
@@ -11,48 +11,48 @@
       "query": "path:\"003 - Programing/Backend\"  ",
       "color": {
         "a": 1,
-        "rgb": 1515246
+        "rgb": 7436030
       }
     },
     {
       "query": "path:\"003 - Programing/Frontend\"  ",
       "color": {
         "a": 1,
-        "rgb": 15475255
+        "rgb": 16076125
       }
     },
     {
       "query": "path:\"003 - Programing/Infrastructure\"  ",
       "color": {
         "a": 1,
-        "rgb": 11657298
+        "rgb": 11206400
       }
     },
     {
       "query": "path:\"003 - Programing/Monitorización\"  ",
       "color": {
         "a": 1,
-        "rgb": 15668479
+        "rgb": 14642145
       }
     },
     {
       "query": "path: \"003 - Programing/Transversal\"  ",
       "color": {
         "a": 1,
-        "rgb": 5431473
+        "rgb": 16774261
       }
     }
   ],
   "collapse-display": false,
   "showArrow": false,
-  "textFadeMultiplier": -3,
-  "nodeSizeMultiplier": 2.26476091476091,
+  "textFadeMultiplier": 3,
+  "nodeSizeMultiplier": 1.80082906924024,
   "lineSizeMultiplier": 1.57564621613205,
   "collapse-forces": false,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
-  "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 0.23668412268561428,
+  "centerStrength": 0.32638124230844,
+  "repelStrength": 8.68320487078179,
+  "linkStrength": 0.347107973314334,
+  "linkDistance": 500,
+  "scale": 0.1474607561275968,
   "close": false
 }

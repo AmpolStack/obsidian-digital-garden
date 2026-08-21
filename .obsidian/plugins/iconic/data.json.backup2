@@ -1,0 +1,129 @@
+{
+  "biggerIcons": "off",
+  "clickableIcons": "desktop",
+  "showAllFileIcons": true,
+  "showAllFolderIcons": true,
+  "minimalFolderIcons": true,
+  "showMarkdownTabIcons": true,
+  "showTitleIcons": true,
+  "showTagPillIcons": true,
+  "showMenuActions": true,
+  "showSuggestionIcons": true,
+  "showQuickSwitcherIcons": true,
+  "showMoveFileIcons": true,
+  "showItemName": "desktop",
+  "useSearchKeywords": "on",
+  "maxSearchResults": 50,
+  "colorPicker1": "list",
+  "colorPicker2": "rgb",
+  "uncolorHover": false,
+  "uncolorDrag": false,
+  "uncolorSelect": false,
+  "uncolorQuick": false,
+  "maxBackups": 2,
+  "dialogState": {
+    "iconMode": true,
+    "emojiMode": false,
+    "rulePage": "file"
+  },
+  "appIcons": {},
+  "tabIcons": {},
+  "fileIcons": {
+    "001 - Personal": {
+      "icon": "lucide-bot",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ],
+      "color": "yellow"
+    },
+    "001 - Personal/Daily.md": {
+      "icon": "lucide-person-standing"
+    },
+    "002 - Estudio Varios": {
+      "icon": "remix-BubbleChartLine",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ],
+      "color": "red"
+    },
+    "003 - Programing": {
+      "icon": "remix-CodeBoxFill",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ],
+      "color": "purple"
+    },
+    "003 - Programing/Backend": {
+      "icon": "lucide-grab",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ],
+      "color": "gray"
+    },
+    "003 - Programing/Backend/Servicios de Terceros/Debezium": {
+      "icon": "lucide-donut",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ]
+    },
+    "003 - Programing/Backend/Servicios de Terceros/Debezium/Commands.md": {
+      "icon": "lucide-dog"
+    },
+    "003 - Programing/Frontend": {
+      "icon": "lucide-view",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ]
+    },
+    "003 - Programing/Infrastructure": {
+      "icon": "lucide-server",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ]
+    },
+    "003 - Programing/Projects": {
+      "icon": "remix-Projector2Fill",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ]
+    },
+    "003 - Programing/Transversal": {
+      "icon": "lucide-tally-5",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ]
+    },
+    "004 - Utilities": {
+      "icon": "lucide-leafy-green",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ],
+      "color": "green"
+    },
+    "005 - Images": {
+      "icon": "lucide-image",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ]
+    }
+  },
+  "bookmarkIcons": {},
+  "tagIcons": {},
+  "propertyIcons": {},
+  "ribbonIcons": {},
+  "fileRules": [],
+  "folderRules": [],
+  "biggerSearchResults": "mobile",
+  "rememberDeletedItems": false
+}

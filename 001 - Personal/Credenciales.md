@@ -1,4 +1,17 @@
 # Credenciales
+- Anytype: 
+	- canoe 
+	- patch 
+	- verb 
+	- deputy 
+	- million 
+	- sugar 
+	- physical 
+	- target 
+	- happy 
+	- helmet 
+	- chaos 
+	- delay
 - **Metamask:**
 	- *pass:* nP9G8]£sQ5#X
 	- *recorver:* 

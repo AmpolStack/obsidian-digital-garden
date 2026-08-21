@@ -8,12 +8,13 @@
   "calendar",
   "obsidian-dashing-cursor",
   "obsidian-advanced-codeblock",
-  "image-converter",
   "obsidian-git",
   "obsidian-icon-folder",
   "homepage",
   "file-tree-alternative",
   "obsidian-plugin-toc",
   "dragger",
-  "obsidian-focus-mode"
+  "obsidian-focus-mode",
+  "obsidian-excel-to-markdown-table",
+  "vault-garden"
 ]
