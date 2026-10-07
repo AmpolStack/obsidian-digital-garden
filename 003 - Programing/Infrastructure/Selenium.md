@@ -5,7 +5,7 @@ Framework de **automatización y testing e2e** de aplicaciones web. Permite cont
 ## Capacidades
 - Navegar, hacer clic, llenar formularios y validar contenido.
 - Controlar protocolos de red, tráfico y comunicación.
-- Soporta varios lenguajes ([[Java]], [[C#]], [[Python]]...).
+- Soporta varios lenguajes ([[Java]], [[C#]], [[003 - Programing/Python/Python/Python]]...).
 
 ## Usos
 - [[Smoke Test]] tras cada despliegue.
