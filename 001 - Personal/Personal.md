@@ -3,7 +3,7 @@
 Mapa de contenido personal.
 
 ## Notas
-- [[Daily]] — registro diario.
+- [[Daily_______________________________]] — registro diario.
 - [[Metas]] — metas y compras.
 - [[Checklist reinstalación]] — checklist de software y cuentas al reinstalar.
 
