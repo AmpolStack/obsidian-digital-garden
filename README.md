@@ -23,4 +23,5 @@ Mapa general del vault.
 
 ## Personales
 
-- [[Metas]] · [[Daily]] · [[Checklist reinstalación]] · [[Credenciales]]
+- [[Metas]] · [[Daily_______________________________]] · [[Checklist reinstalación]] · [[Credenciales]]
+

@@ -37,8 +37,9 @@
       ],
       "color": "yellow"
     },
-    "001 - Personal/Daily.md": {
-      "icon": "lucide-person-standing"
+    "001 - Personal/Daily_______________________________.md": {
+      "icon": "lucide-squirrel",
+      "color": "yellow"
     },
     "002 - Estudio Varios": {
       "icon": "remix-BubbleChartLine",
