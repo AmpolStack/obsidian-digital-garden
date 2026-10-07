@@ -1,0 +1,6 @@
+views:
+  - type: table
+    name: Tabla
+    filters:
+      and:
+        - file.hasLink("001 - Personal/Personal.md")

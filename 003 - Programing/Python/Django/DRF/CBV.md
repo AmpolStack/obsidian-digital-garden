@@ -1,0 +1,12 @@
+***Class By View*** es el equivalente a un controlador en [[DRF]], claro que con su propia naturaleza, este tiene la siguiente sintaxis:
+```python
+from django.views import View
+from django.http import HttpResponse
+
+class SaludoView(View):
+    def get(self, request):
+        return HttpResponse("hola")
+
+    def post(self, request):
+        return HttpResponse("recibido", status=201)
+```
