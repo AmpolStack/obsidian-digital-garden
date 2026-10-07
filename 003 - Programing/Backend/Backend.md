@@ -5,7 +5,7 @@ Mapa de contenido del desarrollo del lado del servidor: lógica de negocio, APIs
 ## Lenguajes
 - [[C#]] — ecosistema .NET / ASP.NET.
 - [[Java]] — JVM / Spring.
-- [[Python]] — scripting y análisis (ver [[SEABORN]]).
+- [[003 - Programing/Python/Python/Python]] — scripting y análisis (ver [[SEABORN]]).
 
 ## Persistencia y ORM
 - [[JPA]] y [[Spring Datasource MLT-DB]] (Java).
