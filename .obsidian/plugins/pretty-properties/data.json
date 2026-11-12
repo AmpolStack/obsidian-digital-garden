@@ -1,6 +1,7 @@
 {
   "hiddenProperties": [
-    "cover"
+    "cover",
+    "banner"
   ],
   "propertyPillColors": {},
   "propertyLongtextColors": {},
@@ -12,7 +13,7 @@
   "iconProperty": "icon",
   "coverProperty": "cover",
   "extraCoverProperties": [],
-  "bannerHeight": 150,
+  "bannerHeight": 250,
   "bannerHeightMobile": 100,
   "bannerHeightPopover": 100,
   "bannerMargin": -20,
@@ -66,7 +67,7 @@
   "enableCustomDateFormat": false,
   "enableCustomDateFormatInBases": false,
   "enableRelativeDateColors": false,
-  "settingsTab": "OTHER",
+  "settingsTab": "BANNERS",
   "enableTaskNotesCount": false,
   "allTNTasksCount": "tn_tasks",
   "completedTNTasksCount": "tn_tasks_completed",
@@ -109,7 +110,7 @@
     }
   },
   "coverPosition": "left",
-  "enableBannersInPopover": false,
+  "enableBannersInPopover": true,
   "enableIconsInPopover": false,
   "enableCoversInPopover": false,
   "hideAllEmptyProperties": false,

@@ -1,6 +1,10 @@
 {
   "accentColor": "#811fd1",
   "cssTheme": "",
+  "enabledCssSnippets": [
+    "banner-fade",
+    "true-black"
+  ],
   "baseFontSize": 10,
   "baseFontSizeAction": true,
   "theme": "obsidian",

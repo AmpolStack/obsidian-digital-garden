@@ -1,0 +1,14 @@
+/* ============================================================
+   Documento en negro puro
+   Solo el fondo de los documentos Markdown.
+   No modifica barras, pestañas, menús, modales ni el resto de la interfaz.
+   ============================================================ */
+
+body.theme-dark .workspace-leaf-content[data-type="markdown"] .view-content,
+body.theme-dark .workspace-leaf-content[data-type="markdown"] .markdown-source-view,
+body.theme-dark .workspace-leaf-content[data-type="markdown"] .markdown-source-view .cm-editor,
+body.theme-dark .workspace-leaf-content[data-type="markdown"] .markdown-source-view .cm-scroller,
+body.theme-dark .workspace-leaf-content[data-type="markdown"] .markdown-reading-view,
+body.theme-dark .workspace-leaf-content[data-type="markdown"] .markdown-preview-view {
+  background-color: #000;
+}

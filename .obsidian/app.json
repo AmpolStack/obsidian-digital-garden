@@ -1,11 +1,11 @@
 {
-  "showInlineTitle": false,
+  "showInlineTitle": true,
   "showLineNumber": true,
   "vimMode": false,
   "showIndentGuide": true,
   "smartIndentList": true,
   "alwaysUpdateLinks": true,
-  "readableLineLength": false,
+  "readableLineLength": true,
   "strictLineBreaks": false,
   "propertiesInDocument": "visible",
   "pdfExportSettings": {
@@ -16,5 +16,6 @@
     "downscalePercent": 85
   },
   "attachmentFolderPath": "005 - Images/Duplicados",
-  "showUnsupportedFiles": false
+  "showUnsupportedFiles": false,
+  "settingsPopoutWindow": true
 }

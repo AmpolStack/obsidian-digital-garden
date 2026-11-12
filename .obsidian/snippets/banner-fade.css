@@ -1,0 +1,49 @@
+/* ============================================================
+   Banner: degradado inferior más largo y con más proyección
+   Pensado para Pretty Properties.
+
+   --pp-banner-fade-extra controla cuánto baja el banner sobre el
+   contenido. Súbelo si quieres más proyección; ponlo a 0px si
+   prefieres que termine justo en el borde del banner.
+   ============================================================ */
+
+body .workspace-leaf-content[data-type="markdown"] .banner-image img {
+  --pp-banner-fade-extra: 32px;
+
+  /* El banner se alarga un poco hacia el documento... */
+  height: calc(var(--banner-height) + var(--pp-banner-fade-extra));
+
+  /* ...y se funde con transparencia, así que funciona igual sobre
+     fondo negro que sobre fondo blanco. */
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    #000 0%,
+    #000 12%,
+    rgba(0, 0, 0, 0.94) 24%,
+    rgba(0, 0, 0, 0.82) 38%,
+    rgba(0, 0, 0, 0.62) 52%,
+    rgba(0, 0, 0, 0.36) 66%,
+    rgba(0, 0, 0, 0.16) 80%,
+    rgba(0, 0, 0, 0.04) 92%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    #000 0%,
+    #000 12%,
+    rgba(0, 0, 0, 0.94) 24%,
+    rgba(0, 0, 0, 0.82) 38%,
+    rgba(0, 0, 0, 0.62) 52%,
+    rgba(0, 0, 0, 0.36) 66%,
+    rgba(0, 0, 0, 0.16) 80%,
+    rgba(0, 0, 0, 0.04) 92%,
+    transparent 100%
+  );
+
+  -webkit-mask-mode: alpha;
+  mask-mode: alpha;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+}

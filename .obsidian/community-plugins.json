@@ -1,20 +1,16 @@
 [
   "cmenu-plugin",
-  "iconic",
   "pretty-properties",
   "obsidian-linter",
   "omnisearch",
-  "obsidian-style-settings",
   "calendar",
   "obsidian-dashing-cursor",
-  "obsidian-advanced-codeblock",
   "obsidian-git",
-  "obsidian-icon-folder",
   "homepage",
   "file-tree-alternative",
   "obsidian-plugin-toc",
   "dragger",
   "obsidian-focus-mode",
   "obsidian-excel-to-markdown-table",
-  "vault-garden"
+  "obsidian-style-settings"
 ]

@@ -49,7 +49,7 @@
       ],
       "color": "red"
     },
-    "003 - Programing": {
+    "003 - Desarrollo": {
       "icon": "remix-CodeBoxFill",
       "unsynced": [
         "ba8278e6459cea67",
@@ -57,7 +57,7 @@
       ],
       "color": "purple"
     },
-    "003 - Programing/Backend": {
+    "003 - Desarrollo/Backend": {
       "icon": "lucide-grab",
       "unsynced": [
         "ba8278e6459cea67",
@@ -65,8 +65,36 @@
       ],
       "color": "gray"
     },
-    "003 - Programing/Backend/Servicios de Terceros/Debezium": {
+    "003 - Desarrollo/Backend/Servicios de Terceros/Debezium": {
       "icon": "lucide-donut",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ]
+    },
+    "003 - Desarrollo/Frontend": {
+      "icon": "lucide-view",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ]
+    },
+    "003 - Desarrollo/Infrastructure": {
+      "icon": "lucide-server",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ]
+    },
+    "003 - Desarrollo/Projects": {
+      "icon": "remix-Projector2Fill",
+      "unsynced": [
+        "ba8278e6459cea67",
+        "c4f639218dabe5ee"
+      ]
+    },
+    "003 - Desarrollo/Transversal": {
+      "icon": "lucide-tally-5",
       "unsynced": [
         "ba8278e6459cea67",
         "c4f639218dabe5ee"
@@ -74,34 +102,6 @@
     },
     "003 - Programing/Backend/Servicios de Terceros/Debezium/Commands.md": {
       "icon": "lucide-dog"
-    },
-    "003 - Programing/Frontend": {
-      "icon": "lucide-view",
-      "unsynced": [
-        "ba8278e6459cea67",
-        "c4f639218dabe5ee"
-      ]
-    },
-    "003 - Programing/Infrastructure": {
-      "icon": "lucide-server",
-      "unsynced": [
-        "ba8278e6459cea67",
-        "c4f639218dabe5ee"
-      ]
-    },
-    "003 - Programing/Projects": {
-      "icon": "remix-Projector2Fill",
-      "unsynced": [
-        "ba8278e6459cea67",
-        "c4f639218dabe5ee"
-      ]
-    },
-    "003 - Programing/Transversal": {
-      "icon": "lucide-tally-5",
-      "unsynced": [
-        "ba8278e6459cea67",
-        "c4f639218dabe5ee"
-      ]
     },
     "004 - Utilities": {
       "icon": "lucide-leafy-green",
@@ -117,6 +117,10 @@
         "ba8278e6459cea67",
         "c4f639218dabe5ee"
       ]
+    },
+    "006 - Proyectos": {
+      "icon": "lucide-projector",
+      "color": "blue"
     }
   },
   "bookmarkIcons": {},

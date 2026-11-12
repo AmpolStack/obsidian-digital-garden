@@ -1,0 +1,36 @@
+/* ============================================================
+   Dithering para el degradado del banner
+   Añade un grano fino sobre la zona de fundido para romper el
+   banding del gradiente (las bandas visibles en degradados largos).
+
+   Requiere que el banner de Pretty Properties esté activo.
+   ============================================================ */
+
+body .workspace-leaf-content[data-type="markdown"] .banner-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+
+  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDAiIGhlaWdodD0iMTQwIj4KICA8ZmlsdGVyIGlkPSJuIj4KICAgIDxmZVR1cmJ1bGVuY2UgdHlwZT0iZnJhY3RhbE5vaXNlIiBiYXNlRnJlcXVlbmN5PSIwLjg1IiBudW1PY3RhdmVzPSIzIiBzdGl0Y2hUaWxlcz0ic3RpdGNoIi8+CiAgICA8ZmVDb2xvck1hdHJpeCB0eXBlPSJzYXR1cmF0ZSIgdmFsdWVzPSIwIi8+CiAgICA8ZmVDb21wb25lbnRUcmFuc2Zlcj4KICAgICAgPGZlRnVuY1IgdHlwZT0ibGluZWFyIiBzbG9wZT0iNCIgaW50ZXJjZXB0PSItMS41Ii8+CiAgICAgIDxmZUZ1bmNHIHR5cGU9ImxpbmVhciIgc2xvcGU9IjQiIGludGVyY2VwdD0iLTEuNSIvPgogICAgICA8ZmVGdW5jQiB0eXBlPSJsaW5lYXIiIHNsb3BlPSI0IiBpbnRlcmNlcHQ9Ii0xLjUiLz4KICAgICAgPGZlRnVuY0EgdHlwZT0ibGluZWFyIiBzbG9wZT0iMCIgaW50ZXJjZXB0PSIxIi8+CiAgICA8L2ZlQ29tcG9uZW50VHJhbnNmZXI+CiAgPC9maWx0ZXI+CiAgPHJlY3Qgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxNDAiIGZpbHRlcj0idXJsKCNuKSIvPgo8L3N2Zz4=");
+  background-size: 420px 420px;
+  background-repeat: repeat;
+
+  opacity: 0.06;
+  mix-blend-mode: soft-light;
+
+  /* Solo en la mitad inferior, donde ocurre el fundido */
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 12%,
+    #000 42%,
+    #000 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 12%,
+    #000 42%,
+    #000 100%
+  );
+}
