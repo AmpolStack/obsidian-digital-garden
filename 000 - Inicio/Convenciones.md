@@ -74,30 +74,40 @@ _private/              → privado y temporal (ignorado por git, sincronizado po
 
 ### 4.1 Estructura: plana por tecnología
 
-Cada tecnología/tema con suficiente contenido tiene **una carpeta propia, todas al mismo nivel**:
+Cada tecnología/tema con suficiente contenido tiene **una carpeta propia, todas al mismo nivel**. Los **lenguajes y sus frameworks son hermanos**, no anidados (`C#` junto a `ASP.NET`, `Java` junto a `Spring`, `Python` junto a `Django`):
 
 ```
 030 - Notas/
-   Angular/Angular.md
-   .NET/.NET.md
-   Java/Java.md
-   Python/Python.md
-   Azure/Azure.md
-   DevOps/DevOps.md
-   Observabilidad/Observabilidad.md
-   Datos/Datos.md
-   Seguridad/Seguridad.md
-   Arquitectura/Arquitectura.md
-   Licencias/Licencias.md
-   Gobernanza/Gobernanza.md
+   Angular/            → framework frontend
+   React/              → librería frontend
+   Web/                → HTML, CSS, JavaScript, TypeScript
+   C#/                 → lenguaje (.NET)
+   ASP.NET/            → framework web .NET
+   WPF/                → framework de escritorio .NET
+   Java/               → lenguaje
+   Spring/             → framework Java
+   Python/             → lenguaje
+   Django/             → framework Python
+   Datos/              → MongoDB, Redis, Kafka, Debezium
+   DevOps/             → CI/CD, deployment, escalado, modelos, nube
+   Observabilidad/     → logs, métricas, trazas, alertas
+   Seguridad/
+   Arquitectura/
+   Licencias/
+   Gobernanza/
+   Azure/
 ```
+
+Además, en la **raíz** de `030 - Notas` viven los MOCs de dominio, que cruzan varias tecnologías:
+
+- `Backend.md`, `Frontend.md`, `Infraestructura.md`
 
 ### 4.2 El MOC da nombre a su carpeta
 
 El **MOC** (Mapa de Contenido) es la nota índice de la carpeta y **lleva el mismo nombre que la carpeta**. Es la tabla de contenido y el punto de entrada del tema.
 
 - `Angular/Angular.md` enlaza a todas las notas de Angular.
-- `Java/Java.md` enlaza a Java, Spring, JPA, etc.
+- `Spring/` agrupa Spring Boot, JPA, Security, Testing, Cloud.
 - Lleva el tag `#tipo/moc`.
 
 ### 4.3 Por qué NO agrupar por dominio (Backend / Frontend / Infra)

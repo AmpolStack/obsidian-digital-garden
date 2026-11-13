@@ -1,1 +1,0 @@
-Es la forma con la cual [[003 - Desarrollo/Frontend/React/React|React]] realiza renderizado de forma nativa, creando una copia del ***DOM*** paralela o ***DOM VIRTUAL*** al verdadero ***DOM***, al registrar y al que ejecutarse un [[Trigger]] este comparará ambos ***DOM*** y actualizará la vista, estte proceso de actualizar se denomina ***Commit*** 
