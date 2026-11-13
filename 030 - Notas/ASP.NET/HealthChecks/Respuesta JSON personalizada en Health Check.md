@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-02-09
+updated: 2026-04-06
+---
+
 Por defecto es feo. Se mejora así:
 ```cs
 app.MapHealthChecks("/health", new HealthCheckOptions 

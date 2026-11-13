@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/observabilidad
+- tipo/concepto
+created: 2026-06-02
+updated: 2026-06-02
+---
+
 Es un servicio de centralización generalizada de Logs, funciona como un servidor externo y de fácil navegación.
 Se instancia en [[Docker]] de la siguiente forma:
 ```yaml

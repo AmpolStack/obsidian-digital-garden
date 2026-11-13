@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-10-03
+updated: 2026-04-06
+---
+
 ### 🔹 Interfaces funcionales básicas (`java.util.function`)
 
 - **`Predicate<T>`** – recibe un argumento y devuelve `boolean`.

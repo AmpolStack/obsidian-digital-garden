@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # React
 
 Librería de [[Javascript]] (y [[Typescript]]) creada por *Facebook* para construir interfaces de usuario basadas en componentes.

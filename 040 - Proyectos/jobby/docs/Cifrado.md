@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- proyecto
+created: 2025-09-14
+updated: 2026-04-06
+---
+
 Se tiene cómo estándar el Algoritmo `AES-256`, 
 Se define con la interfaz `EncryptionService` y de la implementación  `AESEncryptionService`.
 

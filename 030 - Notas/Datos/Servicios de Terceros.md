@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/datos
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Servicios de Terceros
 
 Notas sobre herramientas y servicios externos que se integran en el backend de una aplicación.

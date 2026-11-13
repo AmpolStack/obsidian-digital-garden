@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-02-05
+updated: 2026-04-06
+---
+
 Buenísima pregunta — esta es **mentalidad de senior / staff**, no de principiante 👍  
 Voy a darte **un temario claro, jerárquico y práctico**, no una lista caótica de servicios.
 

@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/moc
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # C#
 
 Lenguaje de programación orientado a objetos creado por *Microsoft*, principal lenguaje para el ecosistema **.NET**. Compila a *IL* y corre sobre el *Common Language Runtime* (CLR).

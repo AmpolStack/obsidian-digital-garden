@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-02-05
+updated: 2026-08-14
+---
+
 # Historia
 Anteriormente, cuando todo [[C#]] estaba limitado exclusivamente a Windows (basura), la exposición de un servidor HTTP era necesaria para [[ASP.NET]], cómo solución se propuso [[IIS]] (Internet information Services), y durante mucho tiempo funcionó.
 

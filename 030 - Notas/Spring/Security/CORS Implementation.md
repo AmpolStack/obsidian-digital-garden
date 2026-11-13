@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-04-30
+updated: 2026-04-06
+---
+
 En Spring Boot puedes implementar **CORS (Cross-Origin Resource Sharing)** de varias formas, dependiendo del nivel de control que necesites:
 
 ---

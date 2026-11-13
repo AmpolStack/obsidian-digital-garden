@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # AGPL3
 
 *GNU Affero General Public License v3*. Variante de [[GPL 3]] orientada a **software en red**.

@@ -17,5 +17,7 @@
   },
   "attachmentFolderPath": "070 - Media",
   "showUnsupportedFiles": false,
-  "settingsPopoutWindow": true
+  "settingsPopoutWindow": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "010 - Inbox"
 }

@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- estudio
+created: 2026-07-14
+updated: 2026-07-14
+---
+
 # Materias
 Recursos Institucionales referentes a las siguientes materias:
 

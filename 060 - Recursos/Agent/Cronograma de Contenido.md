@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- recurso
+created: 2026-03-26
+updated: 2026-04-06
+---
+
 ## 📌 Consideraciones generales
 
 - **Frecuencia:** 3 publicaciones por semana (lunes, miércoles, viernes).  

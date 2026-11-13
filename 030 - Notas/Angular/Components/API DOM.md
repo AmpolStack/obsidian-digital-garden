@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-01-11
+updated: 2026-11-12
+---
+
 El uso del DOM dentro de los [[Components]] se realiza desde el [[Angular]]-way con el API DOM, la cual se lleva a cabo con el [[Injectable & Inject]] sentencia, con el objeto  `ElementRef` el cual devuelve la referencia del componente en el que se inyecta
 
 > Recordar que [[Injectable & Inject]] se deben llamar en el contexto del `Constructor`

@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/observabilidad
+- tipo/moc
+created: 2026-06-02
+updated: 2026-06-02
+---
+
 La *Observabilidad* responde a una estrategia para asegurar la visibilidad de un software para con su estado actual (funcionamiento, operatividad, [[Métricas]], performance...etc.)
 
 Se enfoca especialmente en responder preguntas relacionadas a cómo están operando los sistemas dentro de la estrategia, se vale de 2 componentes fundamentales que lo integran.

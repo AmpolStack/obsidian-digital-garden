@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/moc
+created: 2026-10-04
+updated: 2026-10-05
+---
+
 ## Fase 4: Django REST Framework
 
 ### Qué es DRF

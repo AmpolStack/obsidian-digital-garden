@@ -1,9 +1,13 @@
 ---
-banner: https://i.pinimg.com/736x/08/ee/9a/08ee9a48582e0902d85b2494d84be8a4.jpg
+estado: semilla
 tags:
-  - Infrastructure
-  - Documentation
+- Infrastructure
+- Documentation
+banner: https://i.pinimg.com/736x/08/ee/9a/08ee9a48582e0902d85b2494d84be8a4.jpg
+created: 2026-11-12
+updated: 2026-11-13
 ---
+
 Este es un espacio personal que tengo con la finalidad de instruirme y documentar mi proceso de instalación de [[Arch Linux]], sin paquetes de instalación predefinidos ni nada por el estilo, la idea es instalarlo completamente desde 0 utilizando la ISO oficial.
 
 ## ISO

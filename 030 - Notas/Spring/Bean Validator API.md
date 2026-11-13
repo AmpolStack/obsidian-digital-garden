@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-07-18
+updated: 2026-04-06
+---
+
 Cuando una entidad viola alguna de las restricciones de Bean Validation (@NotNull, @Size, @Email, etc.), el framework no “modifica” el objeto ni lo guarda silenciosamente: registra cada fallo y te lo devuelve para que decidas qué hacer. Hay dos formas principales en que esto se materializa:
 
 ## 1. Validación manual vía `Validator`

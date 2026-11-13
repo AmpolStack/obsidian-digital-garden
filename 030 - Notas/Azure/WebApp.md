@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # WebApp
 
 *Azure App Service (Web Apps)*. Servicio **PaaS** de [[Azure]] que hospeda aplicaciones web y APIs con runtime gestionado, sin administrar servidores.

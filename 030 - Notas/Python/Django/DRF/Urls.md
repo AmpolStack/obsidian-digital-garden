@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-04
+updated: 2026-10-04
+---
+
 [[django]] resuelve URLs con un árbol de patrones.
 
 ### `urls.py` raíz

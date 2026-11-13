@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/moc
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Java
 
 Lenguaje de programación orientado a objetos, multiplataforma, que corre sobre la **JVM** (*Java Virtual Machine*). Muy usado en backend empresarial.

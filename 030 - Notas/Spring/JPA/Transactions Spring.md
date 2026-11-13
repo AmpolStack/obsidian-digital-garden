@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-08-02
+updated: 2026-04-06
+---
+
 # PROPAGATION:
 
 | Propagation          | ¿Qué pasa si ya hay una transacción activa?                      | Comportamiento                      |

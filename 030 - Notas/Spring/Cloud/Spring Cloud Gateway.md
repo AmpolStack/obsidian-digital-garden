@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-08-24
+updated: 2026-04-06
+---
+
 # 🔹 1. Estructura básica en `application.yml`
 
 Cuando trabajas con Spring Cloud Gateway, la sección clave es:

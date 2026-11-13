@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- proyecto
+created: 2026-06-09
+updated: 2026-06-23
+---
+
 Para con el proyecto se listan los siguientes cambios necesarios para exponer en producción:
 
 ### **Migrar los offsets de *Debezium* a *Redis**

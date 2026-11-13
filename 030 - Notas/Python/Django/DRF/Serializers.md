@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-05
+updated: 2026-10-05
+---
+
 Perfecto. Vamos con serializers, que es el corazón de DRF.
 
 ## Qué es un serializer

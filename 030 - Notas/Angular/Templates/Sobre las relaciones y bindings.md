@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2025-05-29
+updated: 2026-04-06
+---
+
 He de definir las reglas más importantes en los [[Bindings]].
 1. **Para con los `[prop]`**:  Una propiedad solo puede ser definida si:
 - El mismo es una propiedad nativa del `DOM`.

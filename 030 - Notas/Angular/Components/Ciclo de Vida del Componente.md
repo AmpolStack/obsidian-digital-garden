@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-01-11
+updated: 2026-10-20
+---
+
 Relacionado a [[Components]]
 ## [Resumen](https://angular.dev/guide/components/lifecycle#summary)
 

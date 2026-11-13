@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/datos
+- tipo/concepto
+created: 2025-09-16
+updated: 2026-04-06
+---
+
 # Tutorial rápido (consola) para **manipular Kafka** — asumiendo el servidor ya está corriendo
 
 A continuación tienes un **cheat-sheet** con los comandos más usados (crear/editar/eliminar topics, ver particiones/replicas, productores/consumidores, grupos, reasignaciones, configs, etc.). Sustituye rutas (`/opt/kafka/bin`), `broker:9092`, nombres y números por los tuyos.

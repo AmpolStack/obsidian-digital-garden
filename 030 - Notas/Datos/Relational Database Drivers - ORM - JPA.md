@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/datos
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Relational Database Drivers - ORM - JPA
 
 Resumen de las formas de conectar y mapear **bases de datos relacionales** en el backend.

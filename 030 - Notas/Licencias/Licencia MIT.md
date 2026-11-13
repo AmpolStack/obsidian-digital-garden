@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Licencia MIT
 
 Licencia de software **permisiva**. Permite usar, copiar, modificar y distribuir el código, incluso con fines comerciales, exigiendo conservar el aviso de copyright.

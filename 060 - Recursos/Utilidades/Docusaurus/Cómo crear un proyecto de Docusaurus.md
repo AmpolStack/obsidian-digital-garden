@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- recurso
+created: 2026-03-13
+updated: 2026-04-06
+---
+
 Este se crea por medio del siguiente comando de  `npx`:
  ```bash
  npx create-docusaurus@latest my-website classic

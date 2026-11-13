@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2025-05-31
+updated: 2026-04-06
+---
+
  Define el contenido que se muestra mientras la dependencia no sea disparada (Util para mantener un aspect-ratio temporal en la pagina, o para indicar al usuario que la dependencia no ha sido cargada).
 
 ```html

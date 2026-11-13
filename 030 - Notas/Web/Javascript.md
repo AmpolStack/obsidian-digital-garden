@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-11-13
+---
+
 # Javascript
 
 Lenguaje de programación interpretado, base de la web moderna. Permite lógica dinámica en el navegador y en servidores (Node.js).

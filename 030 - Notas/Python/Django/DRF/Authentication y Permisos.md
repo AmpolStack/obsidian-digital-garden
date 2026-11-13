@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-07
+updated: 2026-10-07
+---
+
 Vamos con autenticación y permisos en DRF.
 
 ## La diferencia entre autenticación y permisos

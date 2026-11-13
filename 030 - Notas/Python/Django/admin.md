@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-03
+---
+
 El archivo `admin.py` y en general el modulo de `django.contrib.admin` en `settings.py` es una implementación para acelerar los procesos internos en la manipulación de los datos, es decir, es un wrapper sencillo para manipular las BDDs registradas.
 
 El mismo usa dependencias de *auth* para poder gestionarse en permisos y registro de los usuarios. Para crear un usuario se hace la siguiente forma:

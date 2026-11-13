@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- proyecto
+created: 2026-04-12
+updated: 2026-04-12
+---
+
 ### Descripción
 Se refiere a todos los temas que son necesarios de tratar en la documentación técnica, para explicar las decisiones de negocio y las decisiones técnicas.
 

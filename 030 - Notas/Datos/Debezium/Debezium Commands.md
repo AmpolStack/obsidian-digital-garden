@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/datos
+- tipo/concepto
+created: 2025-10-22
+updated: 2026-04-06
+---
+
 Excelente pregunta 🔥  
 Debezium (a través de **Kafka Connect REST API**) expone una **API HTTP completa** que te permite administrar, monitorear y depurar **conectores, tareas y configuraciones**.  
 Te dejo **todos los endpoints útiles**, clasificados y explicados — todo lo que puedes hacer por HTTP con tu contenedor `kafka-connect`.

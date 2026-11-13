@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/moc
+created: 2026-08-14
+updated: 2026-11-13
+---
+
 # Frontend
 
 Mapa de contenido de todo lo relacionado con desarrollo del lado del cliente (lo que el usuario ve e interactúa).

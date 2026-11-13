@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2025-05-31
+updated: 2026-04-06
+---
+
 Se dispara e inicia a cargar el contenido diferido una vez el tiempo especificado pase:
 
 ```html

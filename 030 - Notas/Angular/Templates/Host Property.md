@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-01-11
+updated: 2026-10-20
+---
+
 ## :host
 dentro del decorador `@Component` en [[Components]] se puede invocar la propiedad `host`, la cual permite manipular propiedades CSS con variables, así mismo también permite manipular HTML
 Ejemplo:

@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/observabilidad
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Dashboard
 
 Panel visual que **centraliza** y presenta en una sola vista los datos de un sistema: métricas, logs y alertas en tiempo real.

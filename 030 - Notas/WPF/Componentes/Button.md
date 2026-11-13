@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-11-30
+updated: 2026-04-06
+---
+
 **Te muestro cómo crear un botón estándar con Enum para definir el tipo y color automáticamente:**
 
 ## **1. ENUM Y CLASE BASE**

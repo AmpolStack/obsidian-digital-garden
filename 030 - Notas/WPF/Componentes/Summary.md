@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-11-29
+updated: 2026-04-06
+---
+
 **Objetivo del Sistema (Versión Sencilla):**
 Crear una aplicación de escritorio para controlar quién entra y sale de diferentes lugares (tiendas, oficinas, etc.), asegurando que no se exceda el límite de personas permitido en cada sitio. El sistema maneja dos tipos de usuarios con permisos diferentes.
 

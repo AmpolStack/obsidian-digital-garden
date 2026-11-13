@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-02-06
+updated: 2026-04-06
+---
+
 Tambien llamado ***Scale Up***, corresponde a la capacidad de un servicio en particular, de aumentar sus características computacionales (CPU, GPU, RAM, CD), esta se lleva a cabo para proveer a la misma de mejores prestaciones.
 
 Está directamente relacionada con el aumento de los usuarios, normalmente es reversible. Es la forma clásica de subir aplicaciones, sin embargo tiene un problema en particular.

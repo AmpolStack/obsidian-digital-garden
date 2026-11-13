@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-02-06
+updated: 2026-04-06
+---
+
 Esta técnica de escalado se basa en las **instancias**, entendiendo que una **instancia** es un *VM* que corre el software.
 
 Mientras en el [[Escalado Vertical]] se aumentan las capacidades de una sola *VM*, en el [[Escalado Horizontal]] se incluyen más *VM* que corren el software, y un **balanceador de carga** se encarga de distribuir todo el tráfico entre cada **instancia**.

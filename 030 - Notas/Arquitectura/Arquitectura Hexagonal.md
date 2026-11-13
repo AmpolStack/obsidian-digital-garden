@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/concepto
+created: 2025-06-14
+updated: 2026-04-06
+---
+
 Te presento una estructura completa de un proyecto de ejemplo, analizando cada capa y su propósito:
 
 ```

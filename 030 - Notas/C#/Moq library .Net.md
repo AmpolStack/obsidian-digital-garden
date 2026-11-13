@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-04-25
+updated: 2026-04-06
+---
+
 En **Moq**, la distinción principal entre `Setup` y `SetupGet` (y su contraparte `SetupSet`) es puramente de legibilidad y de “especialización” para propiedades, pero bajo el motor ambos acaban haciendo más o menos lo mismo. A continuación te desgloso las formas más comunes de configurar y verificar un mock en Moq, con ejemplos para que veas cuándo usar cada método.
 
 ---

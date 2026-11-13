@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Spring Boot
 
 Framework del ecosistema **Spring** para crear aplicaciones web y microservicios en [[Java]] con configuración automática y servidor embebido.

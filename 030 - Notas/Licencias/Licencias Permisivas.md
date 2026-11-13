@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/concepto
+created: 2025-04-05
+updated: 2026-04-06
+---
+
 Las licencias permisivas cuando se habla de licencias de software hacen referencia a aquellas que permiten control total por parte de los terceros sobre los recursos de software, con la única condición de incluir un archivo de texto (por convención *`LICENSE.txt`* ) en el proyecto donde se use el recurso.
 
 Ideales para desarrollos ***Open Source*** que quieran publicar sus proyectos cómo recursos de no-compromiso:

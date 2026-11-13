@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # HTML
 
 *HyperText Markup Language*. Lenguaje de marcado que define la **estructura** de una página web mediante etiquetas.

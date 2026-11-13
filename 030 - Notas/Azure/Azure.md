@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/moc
+created: 2026-02-07
+updated: 2026-08-14
+---
+
 # Azure
 
 Plataforma de **nube pública** de Microsoft. Map of Content de todos los conceptos de Azure del vault.

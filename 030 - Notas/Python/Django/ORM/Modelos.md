@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-03
+---
+
 Los modelos en el [[ORM]] de [[django]] funcionan de la siguiente forma, todos nacen desde el objeto `models.Model` de la librería `django.db` y tiene unas capacidades de mapeo importantes, muy similares a la de la mayoría, utilizando siempre code-first como en el siguiente ejemplo:
 ```python
 from django.db import models

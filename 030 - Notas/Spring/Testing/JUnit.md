@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-07-22
+updated: 2026-04-06
+---
+
 ## 1. Dependencia
 
 ```xml

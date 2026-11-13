@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-04
+updated: 2026-10-05
+---
+
 Se entiende que el [[Middleware]] actúa de forma global, para toda la aplicación.
 El [[Mixin]] en cambio apunta solo a la clase donde se hereda.
 Y los [[Decoradores]] apuntan a las funciones donde es necesario ejecutar una funcionalidad.

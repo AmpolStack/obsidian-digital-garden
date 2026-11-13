@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- proyecto
+created: 2025-11-10
+updated: 2026-04-06
+---
+
 ## **INFORME TÉCNICO-ECONÓMICO DETALLADO: SISTEMA INTELIGENTE DE MAPAS DE CALOR**
 
 ---

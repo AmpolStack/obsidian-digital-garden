@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-11-05
+updated: 2026-11-13
+---
+
 En [[React|React]] históricamente se ha ejecutado y creado aplicaciones por medio de el CLI oficial y funcionalidades propias, implementando un Package Manager (npm, pnpm, npx...etc).
 
 Sin embargo hoy día se requieren otras operaciones, para intentar mejorar la seguridad y la optimización de los elementos. [[React|React]] no provee estas operaciones por defecto, sin embargo hay herramientas que si lo hacen, las cuales son precisamente los [[Bundlers]], ellos se encargan de 3 operaciones:

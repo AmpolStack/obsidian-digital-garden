@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-01-11
+updated: 2026-10-20
+---
+
 Los [[Components]] tienen varios ámbitos de selección, de acuerdo a las necesidades del entorno, si se requiere definir un componente totalmente customizado, si se requiere extender el comportamiento de un tag mediante los mismos mediante sus propiedades.
 
 ## [Tipos de selectores](https://angular.dev/guide/components/selectors#types-of-selectors)

@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-02-03
+updated: 2026-04-06
+---
+
 > El origen de su nombre hace referencia a los "canarios" que fueron usados en los siglos XIX y XX para detectar la existencia de grisú (gas tóxico) en las minas de carbón.
 
 La practica de dicha estrategia de despliegue tiene cómo objetivo el "probar" los últimos cambios de una aplicación en un **grupo especifico** de clientes, esta técnica requiere de ser monitoreada, para posteriormente aumentar el tamaño de este grupo si se considera que el despliegue está siendo efectivo, hasta realizar la migración al 100%.

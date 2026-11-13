@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-07-24
+updated: 2026-04-06
+---
+
 El **fail‑fast** es un principio de diseño que busca detectar y reportar errores **lo antes posible**, preferentemente durante el arranque o la fase de inicialización de un sistema, antes de que éste empiece a procesar peticiones reales. De este modo, evitas que una aplicación entre en un estado “engañosamente funcional” pero con mala configuración o dependencias rotas, lo cual podría causar fallos más graves en tiempo de ejecución o, peor aún, corrupción de datos en producción.
 
 ---

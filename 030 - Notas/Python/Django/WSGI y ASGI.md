@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-03
+---
+
 En la [[Estructura]] de [[django]] algo bastante importante es la elección de la interfaz de servidor de aplicación, entendiendo que las diferencias entre cada uno corresponden al soporte de ciertas técnicas y estándares.
 
 - **WSGI:** Estándar de facto pero ya está un poco anticuado, permite comunicación clásica por medio de HTTP 1.1 y no soporta asincronía.

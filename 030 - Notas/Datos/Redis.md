@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/datos
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Redis
 
 Base de datos **en memoria** de tipo *key-value*, usada como caché, cola de mensajes (pub/sub) y almacén de sesiones.

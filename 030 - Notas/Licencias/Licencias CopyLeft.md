@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/concepto
+created: 2025-04-05
+updated: 2026-04-06
+---
+
 Son licencias pensadas para mantener un proyecto o un recurso, independientemente de sus extensiones cómo *Open Source* mientras sea vigente la licencia, si se mantiene en privado el uso de este recurso no es necesario implementar sus restricciones.
 Las más importantes son: 
 - **[[GPL 2]]** : Obliga a todo quien utilice el código o recurso a publicar bajo la misma licencia sus extensiones y configuraciones si es que lo distribuye, en caso de que se mantenga bajo dominio privado no es necesario. Además esta licencia permite la venta de los recursos, pero si alguien la compra ese alguien puede redistribuir el recurso de forma gratuita.

@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # BSL
 
 *Business Source License*. Licencia **source-available** que limita el uso comercial hasta que el producto "cambia" a una licencia abierta tras un periodo (ej. 4 años).

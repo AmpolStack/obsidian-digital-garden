@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-11-28
+updated: 2026-04-06
+---
+
 Aquí tienes un **informe completo, bien estructurado, claro y práctico**, sobre el uso de **ComboBox, RadioButton, CheckBox y DataGrid en WPF**, orientado al aprendizaje y también útil como documento académico o técnico.
 
 ---

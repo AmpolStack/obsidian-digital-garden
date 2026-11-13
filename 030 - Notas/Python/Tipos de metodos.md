@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-03
+---
+
 # Métodos en Python
 
 En Python hay 3 tipos de métodos, y su naturaleza la define el decorador que los acompaña:

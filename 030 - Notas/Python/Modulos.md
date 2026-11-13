@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-20
+---
+
 La modularization en [[Python]] es muy sencilla, y su complejidad disminuye entendiendo que no utiliza *namespaces* como en [[C#/C#|C]] o [[Java]], en su lugar utiliza la misma estructura de carpetas, a cambio de un único requisito, crear un archivo `__init__.py`, dicho archivo si está vacío permite la comunicación dentro y fuera del modulo, pero en dicho archivo se puede incluir de forma manual el comportamiento del módulo para que exporte únicamente lo que se le indique.
 
 Ejemplo:

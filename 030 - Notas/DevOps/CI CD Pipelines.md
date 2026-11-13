@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # CI CD Pipelines
 
 Pipelines de **integración y despliegue continuo**: la secuencia automatizada de pasos que lleva el código desde el repositorio hasta producción.

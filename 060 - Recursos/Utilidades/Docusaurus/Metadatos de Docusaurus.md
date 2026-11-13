@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- recurso
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Metadatos de Docusaurus
 
 Los *frontmatter* (metadatos en YAML al inicio del archivo) controlan cómo [[Docusaurus]] renderiza cada página.

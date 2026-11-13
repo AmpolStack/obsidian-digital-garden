@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-04
+updated: 2026-10-04
+---
+
 ***Function By View*** es una técnica que permite almacenar rutas de acuerdo a funciones independientes, la sintaxis es la siguiente:
 ```python
 from django.http import HttpResponse, JsonResponse

@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-03
+---
+
 ## `AppConfig` en detalle
 
 Cada app tiene una clase `AppConfig` en su `apps.py`. Es la configuración de la app como unidad.

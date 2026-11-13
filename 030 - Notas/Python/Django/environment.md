@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-03
+---
+
 Si bien hay varias maneras de relacionar un `.env` en un proyecto, y sobre todo de [[django]] el estándar es usar la librería `django-environ` el cual se baja por medio del siguiente comando:
 ```bash
 pip install django-environ

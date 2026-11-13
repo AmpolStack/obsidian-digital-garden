@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-11-13
+---
+
 # Typescript
 
 Lenguaje de programación **tipado estáticamente** que es un *superset* de [[Javascript]]. Todo código JS válido es TS válido, pero TS añade tipos en tiempo de compilación.

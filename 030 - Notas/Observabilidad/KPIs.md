@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/observabilidad
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # KPIs
 
 *Key Performance Indicators*. Métricas de negocio que miden el **éxito** de un objetivo o proceso.

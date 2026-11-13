@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Directives
 
 En [[Angular]], las *directivas* extienden el comportamiento del DOM o de los componentes en la plantilla.

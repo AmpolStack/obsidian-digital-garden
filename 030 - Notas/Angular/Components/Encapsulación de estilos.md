@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-01-11
+updated: 2026-10-20
+---
+
 Respecto a las vistas de los [[Components]] se lleva a cabo la técnica de encapsulación de estilos, que consta de separar lógicamente los estilos del proyecto en general, de forma que estos no pueden afectar componentes padres, ni componentes hijos de forma directa.
 
 Esto es configurable, por medio de la propiedad `encapsulation` dentro del decorador `@Component` definida con el *enum* `ViewEncapusulation`.

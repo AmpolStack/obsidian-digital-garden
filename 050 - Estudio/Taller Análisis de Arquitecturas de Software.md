@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- estudio
+created: 2025-10-23
+updated: 2026-08-14
+---
+
 # Taller Análisis de Arquitecturas de Software
 
 ## 1. Mapa Conceptual de Estilos Arquitectónicos

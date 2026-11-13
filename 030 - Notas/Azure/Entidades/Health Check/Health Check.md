@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/moc
+created: 2026-01-22
+updated: 2026-04-06
+---
+
 Es un filtro que propone [[Azure]] para que esta pueda determinar que una aplicación está preparada para funcionar luego de pasar por el estado de **RUNNING***.
 
 Esto por medio de rutas a las que hace ***polling*** en un tiempo definido (por defecto 10 minutos) y por un numero de veces definido (10 veces por defecto).

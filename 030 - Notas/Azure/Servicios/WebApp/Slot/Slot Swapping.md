@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-01-23
+updated: 2026-04-06
+---
+
 El [[Slot Swapping]] o cambio de Ranura hace referencia a la posibilidad de cambiar entre [[Slot]] mientras se ejecutan en runtime, para evitar el **Downtime** o tiempo muerto.
 Es decir, cambiar rápidamente el código y variables de entorno entre [[Slot]] mientras se ejecutan en runtime, remplazando las URL...etc.
 

@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-02-03
+updated: 2026-04-06
+---
+
 Muchas veces confundido cómo parte de las [[Técnicas de Deployment en Producción]], es una **estrategia** cuya función es la de probar cambios, y determinar si estos solucionan o mejoran un comportamiento determinado por el negocio.
 
 En términos simples, entendiendo que existe la aplicación general o instancia **A**, se libera una instancia **B** de la aplicación, la cual tiene distintos cambios, y se despliega para un numero limitado de usuarios, y se monitorizan ambas instancias, posteriormente se compara el comportamiento, y se determina de acuerdo a los parámetros monitorizados si este es un cambio positivo.

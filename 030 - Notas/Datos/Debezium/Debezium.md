@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/datos
+- tipo/moc
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Debezium
 
 Conector de **Change Data Capture (CDC)**: observa los cambios (insert/update/delete) en una base de datos y los publica como eventos en [[Kafka]].

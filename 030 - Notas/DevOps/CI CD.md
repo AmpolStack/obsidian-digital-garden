@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # CI CD
 
 *Continuous Integration / Continuous Delivery (y Deployment)*. Práctica de automatizar la integración, prueba y entrega del código.

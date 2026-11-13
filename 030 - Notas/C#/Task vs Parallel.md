@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-11-14
+updated: 2026-04-06
+---
+
 Vamos paso a paso, de forma **muy clara** y con ejemplos prácticos.
 
 ---

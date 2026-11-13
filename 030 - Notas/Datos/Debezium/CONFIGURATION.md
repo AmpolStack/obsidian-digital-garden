@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/datos
+- tipo/concepto
+created: 2025-10-21
+updated: 2026-04-06
+---
+
 ```yml
 environment:
   # ============ CONEXIÓN A KAFKA ============

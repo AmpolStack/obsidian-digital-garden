@@ -1,9 +1,14 @@
 ---
-banner: "[[banner-black.png]]"
-version: "5.0"
 estado: Borrador fundacional
+tags:
+- proyecto
+banner: '[[banner-black.png]]'
+version: '5.0'
 github: github.com/epora-erp
+created: 2026-10-20
+updated: 2026-10-27
 ---
+
 # Documento Fundacional de Arquitectura, Epora
 
 - [[#1. Resumen ejecutivo|1. Resumen ejecutivo]]

@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Modules
 
 En [[Angular]], un *NgModule* agrupa componentes, directivas, pipes y services relacionados, y define sus dependencias.

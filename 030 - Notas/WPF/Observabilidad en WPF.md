@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-11-28
+updated: 2026-04-06
+---
+
 Aquí tienes **un informe completo, claro, ordenado y profesional**, que explica **Commands + Observables + Data Binding en WPF**, orientado a **MVVM**.  
 Está redactado como documento técnico, listo para estudio o entrega.
 

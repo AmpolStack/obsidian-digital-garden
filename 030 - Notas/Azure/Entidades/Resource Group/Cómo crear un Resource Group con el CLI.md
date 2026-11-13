@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-01-17
+updated: 2026-04-06
+---
+
 Para crear un [[Resource Group en Azure]] se hace de la siguiente forma:
 
 ```bash

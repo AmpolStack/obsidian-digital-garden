@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-02-09
+updated: 2026-08-14
+---
+
 # Configuración de Application Insights en ASP.NET para Health Checks
 
 > ❌ **La app NO debería enviar mensajes a Slack**  

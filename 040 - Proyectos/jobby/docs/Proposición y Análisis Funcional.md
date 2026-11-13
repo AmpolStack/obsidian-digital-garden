@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- proyecto
+created: 2025-11-02
+updated: 2026-04-06
+---
+
 # **Proposición y Análisis Funcional del Sistema Jobby**
 > Heyther Santiago Pérez Blanco
 > Arquitectura y Modelamiento de Software

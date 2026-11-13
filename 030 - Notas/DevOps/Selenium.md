@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-11-13
+---
+
 # Selenium
 
 Framework de **automatización y testing e2e** de aplicaciones web. Permite controlar un navegador real para verificar el comportamiento de la interfaz.

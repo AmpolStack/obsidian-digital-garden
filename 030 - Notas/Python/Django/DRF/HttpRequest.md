@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-04
+updated: 2026-10-04
+---
+
 El objeto `HttpResponse` es la base para los objetos de respuesta en [[django]], en este caso a diferencia de otros frameworks los objetos representan directamente el tipo de respuesta, se tienen las siguientes principales:
 ### `HttpResponse` y subclases
 - `HttpResponse(content)`: respuesta de texto.

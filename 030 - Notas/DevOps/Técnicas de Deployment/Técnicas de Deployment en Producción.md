@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-01-29
+updated: 2026-04-06
+---
+
 Cuando una aplicación corre y se encuentra en ***Runtime*** se deben tener en cuenta diversos factores que pueden resultar negativos para el negocio o la lógica de la aplicación:
 - Sesiones sin **drenar**.
 - Tiempo en ***Downtime***

@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- proyecto
+created: 2026-04-04
+updated: 2026-04-06
+---
+
 # Contributing to Jobby ERP 🚀
 
 First of all, thank you for considering contributing to Jobby ERP! It's people like you who make open-source a great tool for the Colombian developer community.

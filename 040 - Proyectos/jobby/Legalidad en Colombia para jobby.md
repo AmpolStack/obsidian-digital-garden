@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- proyecto
+created: 2026-02-28
+updated: 2026-04-06
+---
+
 ¡Excelente pregunta! Esto es exactamente lo que necesitas para que Jobby sea **legal y funcional en Colombia**. Vamos a desglosarlo completo.
 
 ## 🇨🇴 DIAN: Todo lo que Jobby necesita para ser legal en Colombia

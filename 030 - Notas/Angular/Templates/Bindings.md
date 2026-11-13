@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-01-11
+updated: 2026-10-20
+---
+
 En [[Angular]] y sobre todo en el contexto de los [[Components]], los bindings son una herramienta totalmente usual, define cómo se relaciona el [[Typescript]] con el HTML y CSS.
 
 Hay básicamente 3 tipos:

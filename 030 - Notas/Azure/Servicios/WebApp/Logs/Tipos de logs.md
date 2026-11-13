@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-01-17
+updated: 2026-08-14
+---
+
 ## Tipos de logs
 
 - Ver también: [[Logs de App Service Linux]] — logs de la plataforma.

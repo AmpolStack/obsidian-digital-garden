@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/moc
+created: 2026-01-22
+updated: 2026-04-06
+---
+
 Un **Slot** es una unidad o replica de una [[WebApp]], tambien denominado **Ranura**, el mismo corre sobre Azure con lo que debería ser una copia inexacta de la [[WebApp]] principal.
 
 ![[Slots image.png|493x456]]

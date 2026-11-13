@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-01-17
+updated: 2026-04-06
+---
+
 ***Azure*** Contempla el tema de las variables de entorno para sus *WebApps*, las mismas sobrescriben las variables de entorno de los frameworks donde se ejecuten, lo que permite obtener un comportamiento esperable en el framework que se despliega, esto permite multiples configuraciones.
 
 Típicamente las variables de entorno se definen en archivos con extensión `yaml` o `json`, para los que *Azure* es totalmente compatible, permitiendo incluso anidar, cómo en los siguientes ejemplos:

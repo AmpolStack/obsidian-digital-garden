@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2025-05-30
+updated: 2026-04-06
+---
+
 Se determina la sentencia `@if` dentro de [[Angular]] HTML, cómo una operación lógica que se ejecuta en el runtime de angular, y se compila a lógica clásica en javascript, sigue la siguiente sintaxis básica:
 ```ts
 @if (a > b) {

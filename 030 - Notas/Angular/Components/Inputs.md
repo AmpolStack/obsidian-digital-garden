@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-01-11
+updated: 2026-10-20
+---
+
 Es un objeto que extiende de [[Signals]] definido cómo `InputSignal<T>`, el cual permite la comunicación entre [[Components]], generalmente entre padres a hijos.
 
 > Los `Inputs` son solo usables cuando los [[Selectores en Componentes]] son o por `tags` o `directives`

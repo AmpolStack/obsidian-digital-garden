@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-04
+updated: 2026-10-04
+---
+
 En [[django]] y en general en las app web, un middleware es una capa que envuelve el ciclo request/response. Se ejecuta en orden de arriba hacia abajo en el request, y de abajo hacia arriba en el response.
 ### Estructura
 ```python

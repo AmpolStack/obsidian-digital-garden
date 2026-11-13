@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-12-01
+updated: 2026-04-06
+---
+
 # **Informe de Stored Procedures y Triggers - Funcionalidades y Transacciones**
 
 ## **STORED PROCEDURES**

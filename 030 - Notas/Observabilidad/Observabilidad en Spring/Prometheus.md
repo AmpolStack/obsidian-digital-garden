@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/observabilidad
+- tipo/concepto
+created: 2026-06-02
+updated: 2026-06-02
+---
+
 Es un servicio externo que tiene la tarea de almacenar las métricas de multiples fuentes (servicios). 
 Se configura por medio del archivo `prometheus.yml` en la ruta `/` de la siguiente forma:
 ```yaml

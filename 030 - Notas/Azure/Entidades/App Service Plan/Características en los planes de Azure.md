@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-02-28
+updated: 2026-04-06
+---
+
 [[App Service Plan en Azure]] expone unas capacidades especificas y relativas en cada plan, existen muchos planes, sin embargo de acuerdo a la región, tipo de servicio y *SO* existente, relaciona una cantidad definida de planes.
 
 Sin embargo, lo importante de ello no es saberse todos los planes, lo importante es saber identificar cuando conviene más un plan que otro, y para ello se necesita de saber leer y identificar todas y cada una de las características de los planes

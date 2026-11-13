@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/moc
+created: 2026-11-05
+updated: 2026-11-05
+---
+
 React es una librería (no un framework) de [[Frontend]], este tiene una filosofía basada en la simplicidad, y en la pluginficación dinámica, es decir, este no provee de todas las funcionalidades necesarias para una aplicación moderna, si no que provee el core (lo fundamental) y sobre el se agregan otros plugins o librerías, como el routing...etc.
 
 ## Filosofía

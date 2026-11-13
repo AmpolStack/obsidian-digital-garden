@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/observabilidad
+- tipo/concepto
+created: 2026-06-02
+updated: 2026-06-02
+---
+
 Mecanismo de ***Spring*** que tiene la función de exponer los datos de *[[Micrometer]]* en rutas `HTTP`, como: 
 ```
 /actuator/health      → está viva la app? está bien conectada a DB y Redis?

@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2025-05-31
+updated: 2026-08-14
+---
+
 O **disparador**, es el encargado dentro del contexto de la [[Carga diferida]], de indicar cuando las dependencias deben iniciar a cargarse.
 
 ## Tipos de Trigger

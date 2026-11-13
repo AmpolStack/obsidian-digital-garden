@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- proyecto
+created: 2025-10-06
+updated: 2026-04-06
+---
+
 ```bash
 export KAFKA=/opt/kafka
 

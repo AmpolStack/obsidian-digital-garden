@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-02-07
+updated: 2026-04-06
+---
+
 En la [[Infraestructura]] Cuando una aplicación crece y realiza mejoras, se tienen que realizar cambios en sus servicios implicados, no solo en el código, si no tambien en por ejemplo, una base de datos.
 
 El problema surge cuando esos cambios "olvidan" inmediatamente las implementaciones anteriores, puesto que estas pueden ser necesarias para un posible *rollback* o una operatividad de varias versiones de la aplicación.

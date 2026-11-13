@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Beans
 
 Los *beans* son **objetos gestionados por el contenedor de Spring**. El contenedor crea, configura y destruye estas instancias, y resuelve sus dependencias automáticamente.

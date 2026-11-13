@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- proyecto
+created: 2026-03-02
+updated: 2026-04-06
+---
+
 Excelente pregunta. Pasar de lo textual a lo visual es el siguiente paso para tener una visión clara y compartible del proyecto. Los gráficos te ayudarán a identificar vacíos, dependencias y a comunicar tus ideas de manera más efectiva (a ti mismo en el futuro, o a posibles colaboradores).
 
 Te recomiendo crear un conjunto de **4 tipos de diagramas clave**, cada uno con un propósito específico. No necesitas hacerlos todos de una vez, pero sí tenerlos como meta.

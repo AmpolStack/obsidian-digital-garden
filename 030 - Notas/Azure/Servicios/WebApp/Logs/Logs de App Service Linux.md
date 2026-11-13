@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-02-06
+updated: 2026-04-06
+---
+
 ```bash
 2026-02-07T01:27:59.2933765Z _____
 

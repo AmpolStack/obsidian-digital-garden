@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-05
+updated: 2026-11-13
+---
+
 A diferencia de en [[django]], [[DRF]] tiene unas diferencias puntuales respecto a su [[Django/DRF/Lifecycle|Lifecycle]], se definen a continuación:
 ## El lifecycle en DRF
 

@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/moc
+created: 2025-05-30
+updated: 2026-04-06
+---
+
 En [[Angular]], y dentro del contexto de la [[Components Composition]], las estructuras definidas cómo `Pipes` son entes de transformación, que permiten cambiar el tipo o el formato de una variable definida para con las *Views*.
 
 Ejemplo:

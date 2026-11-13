@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # GPL 3
 
 *GNU General Public License versión 3* (2007). Licencia de **copyleft fuerte**, sucesora de [[GPL 2]].

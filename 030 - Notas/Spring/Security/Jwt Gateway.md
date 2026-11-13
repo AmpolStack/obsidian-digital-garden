@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-08-24
+updated: 2026-04-06
+---
+
 # Implementación para **Gateway (reactivo)** — `ReactiveJwtService` + filtro que añade headers
 
 Perfecto — aquí tienes **todo listo** para pegar en tu gateway Spring Cloud (reactive). Incluye:

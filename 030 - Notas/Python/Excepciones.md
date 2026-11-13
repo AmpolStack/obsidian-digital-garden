@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-03
+---
+
 Gestionar excepciones en [[Python]] es bastante similar al resto de lenguajes, utilizando las mismas nomenclaturas y patrones, más con alguna que otra diferencia, la sintaxis es la siguiente:
 
 ```python

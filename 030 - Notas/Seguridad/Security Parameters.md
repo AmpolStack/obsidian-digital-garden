@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/seguridad
+- tipo/concepto
+created: 2025-04-30
+updated: 2026-04-06
+---
+
 Aquí tienes un resumen de las prácticas de seguridad más comunes y recomendadas para la capa de backend, organizadas por categorías:
 
 ---

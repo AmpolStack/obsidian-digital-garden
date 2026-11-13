@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-11-12
+---
+
 # Spring Datasource MLT-DB
 
 Documentación de las conexiones y datasources usados en el proyecto con bases de datos en Spring Boot (MLT = proyecto/BD con múltiples datasources).

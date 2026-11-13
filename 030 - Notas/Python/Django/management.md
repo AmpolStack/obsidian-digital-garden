@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-03
+---
+
 Es un archivo que permite la interacción directa con las funciones core de django en el contexto de la terminal.
 
 ## Commands

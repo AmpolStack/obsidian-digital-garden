@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-02-07
+updated: 2026-04-06
+---
+
 Para desplegar una [[WebApp en Azure]]
 ### Método 1: `az webapp deploy` (ZIP Manual) 
 

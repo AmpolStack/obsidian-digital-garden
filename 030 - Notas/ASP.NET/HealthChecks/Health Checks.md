@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-02-09
+updated: 2026-08-14
+---
+
 En [[ASP.NET]] cuando y en general en los frameworks se ocupa de una manera de "comprobar" que todos o algunos aspectos en una aplicación estén funcionando, y se ha determinado por medio de la experiencia que la mejor manera de hacerlo es por medio de endpoints, es por ello que *.NET* provee de un api para dichas actividades.
 # Agregar Health Checks
 Para habilitar los [[Health Check]] en *.NET* basta con la siguiente línea:

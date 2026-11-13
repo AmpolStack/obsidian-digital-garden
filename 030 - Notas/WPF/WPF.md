@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/moc
+created: 2026-08-14
+updated: 2026-11-13
+---
+
 # WPF
 
 *Windows Presentation Foundation*. Tecnología de [[C#]] para crear aplicaciones de **escritorio** en Windows con UI declarativa en **XAML**.

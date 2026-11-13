@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-20
+---
+
 Es un framework de [[Python]] pensado para la simplicidad y la manipulación de plataformas en la web, no suena a ser una excelente idea en un mercado repleto de soluciones optimizadas, más sin embargo permite exportar a producción proyectos supremamente rápido.
 
 ## Proyecto vs App

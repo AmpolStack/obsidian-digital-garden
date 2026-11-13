@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-20
+---
+
 [[Pip]] es el manejador de paquetes principal de [[Python|Python]], el equivalente a `npm`, `componser`, `artissan`, `nuget`, `maven`...etc.
 Permite instalar paquetes desde su plataforma, tiene 2 modalidades de uso
 

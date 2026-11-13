@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/moc
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Licencias
 
 Mapa de contenido sobre **licencias de software** y sus tipos.

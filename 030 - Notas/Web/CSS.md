@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-11-13
+---
+
 # CSS
 
 *Cascading Style Sheets*. Lenguaje que define la **presentación visual** de documentos [[HTML]].

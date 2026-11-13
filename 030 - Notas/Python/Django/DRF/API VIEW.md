@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-05
+updated: 2026-10-05
+---
+
 ### `APIView`: la base
 
 `APIView` es la clase base de [[DRF]]. Hereda de `View` de Django, pero añade todo lo anterior.

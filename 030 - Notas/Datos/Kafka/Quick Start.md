@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/datos
+- tipo/concepto
+created: 2025-09-16
+updated: 2026-04-06
+---
+
 
 > Nota rápida: Apache Kafka 4.0 ofrece ya imagen oficial `apache/kafka:4.0.0` y KRaft es el modo recomendado (eliminando ZooKeeper). Te dejo fuentes oficiales para los puntos clave. ([Apache Kafka](https://kafka.apache.org/downloads?utm_source=chatgpt.com "Download - Apache Kafka"), [docs.confluent.io](https://docs.confluent.io/platform/current/installation/docker/config-reference.html?utm_source=chatgpt.com "Docker Image Configuration Reference for Confluent ..."))
 

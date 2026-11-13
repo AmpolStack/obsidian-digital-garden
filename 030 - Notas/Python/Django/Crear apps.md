@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-03
+---
+
 Para crear una app en [[django]] se hace por medio del siguiente comando:
 ```bash
 python manage.py startapp mi_app

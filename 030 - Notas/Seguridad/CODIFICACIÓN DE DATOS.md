@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/seguridad
+- tipo/concepto
+created: 2026-01-11
+updated: 2026-11-12
+---
+
 
 |                Tipo de Dato                 | ¿Qué técnica usar cuando?        | Algoritmo recomendado                          | Tipo                | ¿Reversible? |
 | :-----------------------------------------: | -------------------------------- | ---------------------------------------------- | ------------------- | ------------ |

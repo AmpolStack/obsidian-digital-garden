@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2025-05-31
+updated: 2026-04-06
+---
+
 Define una clausula que se dispara cuando una expresión ***Booleana*** es igual a `true`.
 
 Se expresa con la palabra reservada `when`:

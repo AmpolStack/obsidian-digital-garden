@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2025-05-31
+updated: 2026-04-06
+---
+
 Define una variable constante con la instancia `@let`, util para cuando una variable es usada en multiples momentos de un template.
 
 > Al igual que un `const`, la instancia `@let` no puede reasignarse, una vez se define en su creación el valor, no puede ser modificado.

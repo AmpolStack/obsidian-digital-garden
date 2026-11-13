@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- proyecto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Jobby
 
 Mapa de contenido del proyecto **jobby** (plataforma de empleo/identificación). Documentación técnica y de negocio.

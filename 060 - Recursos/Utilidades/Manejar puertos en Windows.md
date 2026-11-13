@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- recurso
+created: 2026-06-07
+updated: 2026-06-07
+---
+
 Con el siguiente comando se pueden obtener los PID y puertos de los procesos
 ```bash
 netstat -ano 

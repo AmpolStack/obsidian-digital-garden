@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Plan de Azure
 
 *App Service Plan*. Define la **capacidad de cómputo** (instancias, vCPUs, memoria, tier) sobre la cual corren una o varias WebApps en [[Azure]].

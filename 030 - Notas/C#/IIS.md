@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # IIS
 
 *Internet Information Services*. Servidor web de **Windows** de Microsoft, usado como *reverse proxy* frontal para exponer aplicaciones [[ASP.NET]] a internet.

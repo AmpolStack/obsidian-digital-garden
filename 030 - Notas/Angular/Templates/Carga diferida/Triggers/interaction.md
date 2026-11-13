@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2025-05-31
+updated: 2026-04-06
+---
+
 Carga el contenido y los recursos cuando se interactúa con el componente especificado, con lo eventos `click` y `keydown`.
 
 **Si no se especifica un componente**, se va disparar siempre que la interacción se dé con el [[@placeholder]] .

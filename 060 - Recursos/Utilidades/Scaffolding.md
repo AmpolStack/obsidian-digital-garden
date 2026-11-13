@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- recurso
+created: 2026-02-09
+updated: 2026-04-06
+---
+
 ```bash
 ### SCAFFOLDING IN EF FOR SQL SERVER IN .NET CLI
 dotnet ef dbcontext scaffold "Server=Me1097;Database=JwtDbBase;Trusted_Connection=true;TrustServerCertificate=true;" Microsoft.EntityFrameworkCore.SqlServer -o Models2  

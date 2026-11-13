@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # GPL 2
 
 *GNU General Public License versión 2*. Licencia de **copyleft fuerte** de la FSF (1991).

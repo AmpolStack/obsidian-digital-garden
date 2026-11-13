@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # MPL
 
 *Mozilla Public License*. Licencia de **copyleft débil** (nivel archivo).

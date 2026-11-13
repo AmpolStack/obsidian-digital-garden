@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-01-20
+updated: 2026-04-06
+---
+
 Donde:
 - Nube Publica = [[OpEx]]
 - Nube Privada = [[CapEx]]

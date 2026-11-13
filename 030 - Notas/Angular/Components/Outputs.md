@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2025-05-18
+updated: 2026-04-06
+---
+
 Extensión de `Signal` el cual permite la comunicación de hijos a padres, con exactamente las mismas capacidades de `input` y `output`.
 Ejemplo:
 

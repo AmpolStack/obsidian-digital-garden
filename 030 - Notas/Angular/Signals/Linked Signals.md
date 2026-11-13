@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2025-05-17
+updated: 2026-04-06
+---
+
 Una ***linked signal*** es un objecto con un comportamiento hibrido entre las [[Signals]] computadas y escribibles, esta tiene la capacidad de cambiar en base a cómo cambie el comportamiento de la ***signal*** observada. Ejemplo:
 
 ```ts

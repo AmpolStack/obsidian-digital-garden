@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-03
+---
+
 Un decorador en [[Python]] es básicamente una función que recibe una función y retorna otra función, su tarea es hacer tareas de wrapper en los objetos que la invocan (incluyendo funciones entendiendo que en *python* estas son objetos de primer orden).
 
 En otras palabras es una implementación del patrón *Pipeline* pero en lugar de aplicarse en runtime se aplica en la construcción del app (1 sola vez).

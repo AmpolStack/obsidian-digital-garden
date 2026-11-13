@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/observabilidad
+- tipo/concepto
+created: 2026-06-02
+updated: 2026-06-02
+---
+
 Es un motor de métricas nativo el cual mide datos claves y puntuales en el servidor
 
 En [[Spring Boot]] se instala de la siguiente forma:

@@ -1,11 +1,14 @@
 ---
+estado: evergreen
 tags:
-  - tipo/referencia
-  - estado/evergreen
+- tipo/referencia
+created: 2026-11-12
+updated: 2026-11-13
 ---
+
 # Convenciones del Vault
 
-> Documento maestro de organización. Define **dónde va cada cosa**, **cómo se nombra**, **qué tags se usan** y **cómo se trabaja día a día**. Si dudas al crear una nota, la respuesta está aquí.
+> Documento maestro de organización. Define **dónde va cada cosa**, **cómo se nombra**, **qué tags y propiedades se usan** y **cómo se trabaja día a día**. Si dudas al crear una nota, la respuesta está aquí.
 
 ---
 
@@ -159,15 +162,17 @@ Un tag **no** es una segunda jerarquía de carpetas. Son **pocos, transversales 
 | `#tipo/errores` | Troubleshooting |
 | `#tipo/referencia` | Enlaces y docs externas |
 
-**Familia 3 — `#estado/*` (madurez de la nota):**
+**Familia 3 — el estado es una *propiedad*, no un tag.**
 
-| Tag | Significado |
+La madurez de la nota se guarda en la propiedad `estado`, con uno de estos valores:
+
+| Valor | Significado |
 | --- | --- |
-| `#estado/semilla` | Captura rápida, sin pulir |
-| `#estado/creciendo` | Útil pero incompleta |
-| `#estado/evergreen` | Terminada y confiable |
+| `semilla` | Captura rápida, sin pulir |
+| `creciendo` | Útil pero incompleta |
+| `evergreen` | Terminada y confiable |
 
-Filtrar `#estado/semilla` te dice exactamente qué falta madurar.
+Así el estado aparece en el panel de Propiedades (con su selector) sin ensuciar la lista de tags. Filtrar por `estado: semilla` te dice exactamente qué falta madurar.
 
 **Familia 4 — `#tech/*` (opcional):** `#tech/angular`, `#tech/spring`, `#tech/azure`. Solo si de verdad vas a filtrar por tecnología. Como la carpeta ya te la da, suele ser redundante: **empezar sin esta familia**.
 
@@ -178,7 +183,7 @@ Filtrar `#estado/semilla` te dice exactamente qué falta madurar.
 3. **Máximo 3 niveles.** Un 4º nivel es señal de que quieres un enlace, no un tag.
 4. **No etiquetes lo obvio.** Una nota en `Angular/` no necesita `#angular`.
 5. **No crees un tag para algo que ya es una carpeta.**
-6. **Prefijo por familia** (`stack/`, `tipo/`, `estado/`) para que el panel de tags quede agrupado.
+6. **Prefijo por familia** (`stack/`, `tipo/`) para que el panel de tags quede agrupado. El estado no es un tag: es la propiedad `estado`.
 
 ### 5.4 Ejemplo aplicado
 
@@ -191,17 +196,19 @@ Antes:
 Después:
 
 ```
-030 - Notas/.NET/Health Check.md
+030 - Notas/ASP.NET/Health Check.md
 ---
+estado: creciendo
 tags:
   - stack/observabilidad
   - tipo/concepto
-  - estado/creciendo
+created: 2026-02-09
+updated: 2026-08-14
 ---
 ```
 
-- **Hogar:** `.NET/` (su tecnología).
-- **Vistas:** aparece en `#stack/observabilidad` y `#tipo/concepto`.
+- **Hogar:** `ASP.NET/` (su tecnología).
+- **Vistas:** aparece en `#stack/observabilidad`, en `#tipo/concepto` y en `estado: creciendo`.
 - **Enlaces:** lo enlazan `Health Checks.md` y `Observabilidad.md`.
 
 ---
@@ -216,6 +223,7 @@ tags:
 
 ```yaml
 ---
+estado: semilla
 tags:
   - task
 status: todo          # todo | doing | done
@@ -227,6 +235,8 @@ projects:
 contexts:
   - "#stack/backend"
 timeEstimate: 90      # minutos
+created: 2026-11-13
+updated: 2026-11-13
 ---
 ```
 
@@ -354,12 +364,17 @@ En *Files & Links → Excluded files* puedes añadir `_private` para sacarlo del
 
 ```yaml
 ---
+estado: semilla        # semilla | creciendo | evergreen
 tags:
   - stack/backend
   - tipo/concepto
-  - estado/semilla
+created: 2026-11-13
+updated: 2026-11-13
 ---
 ```
+
+- `estado` y `tags` son **manuales**: el estado se elige, los tags se infieren de la carpeta y del tipo de nota.
+- `created` / `updated` se pueden **automatizar**: el plugin **Linter** (regla `yaml-timestamp`, con *Lint on save*) o **Update time on edit** los mantienen al guardar. Obsidian, por sí solo, no los rellena.
 
 ### 11.2 Frontmatter de una tarea
 
@@ -390,7 +405,7 @@ Ver sección [6.2](#6.2-frontmatter-de-una-tarea).
 ### 12.2 Semanal
 
 1. Vaciar `010 - Inbox` (cada captura a su carpeta).
-2. Revisar `#estado/semilla` y madurar una o dos notas.
+2. Revisar las notas con `estado: semilla` y madurar una o dos.
 3. Archivar lo terminado en `080 - Archivo`.
 4. Actualizar `Metas.md`.
 5. Revisar que las tareas tengan fecha y proyecto.
@@ -411,6 +426,7 @@ No se hace todo de golpe.
 
 ## 14. Checklist de arranque
 
+- [x] Propiedades añadidas a todas las notas: `estado`, `tags`, `created`, `updated`.
 - [ ] `010 - Inbox/` creada con su nota índice.
 - [ ] `_private/` creada (`personal/`, `scratch/`, `credenciales/`).
 - [ ] `_private/` añadida al `.gitignore`.

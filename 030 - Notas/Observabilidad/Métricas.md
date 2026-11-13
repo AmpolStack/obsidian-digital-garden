@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/observabilidad
+- tipo/concepto
+created: 2026-06-02
+updated: 2026-06-02
+---
+
 Se basa en los [[KPIs]] de un negocio para generar información relevante, no se considera de forma directa como un componente de la [[Monitorización]] sin embargo suele integrarse de la misma forma y darse en entornos de un servidor único o un servidor centralizado.
 
 ---

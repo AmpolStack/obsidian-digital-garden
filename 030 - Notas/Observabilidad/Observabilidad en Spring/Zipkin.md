@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/observabilidad
+- tipo/concepto
+created: 2026-06-02
+updated: 2026-06-02
+---
+
 Tarea similar a [[Prometheus]] pero con Trazas.
 
 En [[Docker]] se declara de la siguiente forma:

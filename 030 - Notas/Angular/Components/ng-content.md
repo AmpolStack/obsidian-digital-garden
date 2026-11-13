@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-01-11
+updated: 2026-10-20
+---
+
 Es una clausula que define la ubicación de los tags contenidos dentro de los [[Components]], sea de forma genérica o con selectores.
 Ejemplo:
 

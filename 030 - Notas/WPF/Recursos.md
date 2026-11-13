@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-11-30
+updated: 2026-04-06
+---
+
 **Te explico cómo funcionan los Resources en WPF y el App.xaml - es SUPER importante para aplicaciones profesionales:**
 
 ## **1. JERARQUÍA DE RECURSOS EN WPF**

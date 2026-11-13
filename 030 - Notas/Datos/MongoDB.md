@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/datos
+- tipo/concepto
+created: 2025-10-17
+updated: 2026-04-06
+---
+
 Aquí tienes un **tutorial práctico paso a paso** para que te familiarices con las operaciones básicas de MongoDB usando la consola (`mongosh`) y, al final, cómo hacer lo mismo desde Java con Spring Data MongoDB.
 
 ---

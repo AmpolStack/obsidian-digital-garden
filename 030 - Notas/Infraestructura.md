@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/moc
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Infraestructura
 
 Mapa de contenido sobre **infraestructura y plataforma**: nubes, modelos, despliegue y operación.

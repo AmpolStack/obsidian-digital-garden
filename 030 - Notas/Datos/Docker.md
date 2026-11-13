@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/datos
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Docker
 
 Plataforma para empaquetar aplicaciones y sus dependencias en **contenedores** ligeros y portables.

@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # LGPL V3
 
 *GNU Lesser General Public License v3*. Licencia de **copyleft débil**, pensada para **librerías**.

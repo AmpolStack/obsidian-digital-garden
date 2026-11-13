@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2025-05-31
+updated: 2026-04-06
+---
+
 Define lo que va mostrarse mientras cargan las dependencias (luego de que el  [[Trigger]] se ejecute), y luego de que se ejecute la instancia [[@placeholder]] (si existe).
 
 ```html

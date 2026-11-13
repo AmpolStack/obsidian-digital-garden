@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-03
+---
+
 En [[Python]] una compresión es azúcar sintáctica extrema, se refiere a la capacidad de hacer transformaciones rápidas a listas con expresiones muy similares a las lambda
 
 ## Sintaxis

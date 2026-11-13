@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/observabilidad
+- tipo/concepto
+created: 2026-06-02
+updated: 2026-06-02
+---
+
 Es una UI que permite visualizar el comportamiento general de toda un producto de software, allí conviven visualmente los datos de todas las métricas, trazas y logs obtenidos en cada una de las aplicaciones y servicios registrados, se refieren a ella como un "*Dashboard* operativo".
 
 En [[Docker]] se instancia de la siguiente manera:

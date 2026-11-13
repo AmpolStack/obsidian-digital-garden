@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/concepto
+created: 2026-08-15
+updated: 2026-08-20
+---
+
 - [[#Ciclo de vida|Ciclo de vida]]
 - [[#Formato de un ADR|Formato de un ADR]]
 - [[#Estructura de un ADR|Estructura de un ADR]]

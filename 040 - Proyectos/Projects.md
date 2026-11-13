@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/moc
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Projects
 
 Mapa de contenido de proyectos y casos de estudio.

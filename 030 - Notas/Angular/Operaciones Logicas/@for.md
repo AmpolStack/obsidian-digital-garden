@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2025-05-30
+updated: 2026-04-06
+---
+
 Se puede recorrer un `Iterable<>` con la sentencia `@for`, de la siguiente manera:
 ```ts
 @for (item of items; track item.id) {

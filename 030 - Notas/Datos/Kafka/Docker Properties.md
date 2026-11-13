@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/datos
+- tipo/concepto
+created: 2025-09-15
+updated: 2026-04-06
+---
+
 ## 🔹 Variables comunes a Controller y Brokers
 
 ### `KAFKA_PROCESS_ROLES`

@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2025-05-17
+updated: 2026-04-06
+---
+
 Consta de un recurso de procesos asíncrono, el cual dispara una función asíncrona si las [[Signals]] que observa en el *request* le notifican.
 Ejemplo:
 ```ts

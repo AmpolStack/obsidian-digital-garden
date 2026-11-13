@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/moc
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Utilities
 
 Mapa de contenido de utilidades y herramientas de desarrollo.

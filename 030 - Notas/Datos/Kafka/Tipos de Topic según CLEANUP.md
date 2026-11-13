@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/datos
+- tipo/concepto
+created: 2025-09-21
+updated: 2026-06-22
+---
+
 ## 🔹 1. ¿Cómo se llaman los "topics por defecto"?
 
 - Cuando no configuras nada especial, Kafka crea un **topic con cleanup.policy=delete**.

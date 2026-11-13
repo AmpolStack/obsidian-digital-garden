@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/moc
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # JPA
 
 *Java Persistence API*. Especificación de [[Java]] para el **mapeo objeto-relacional** (ORM), gestionada en Spring por **Hibernate**.

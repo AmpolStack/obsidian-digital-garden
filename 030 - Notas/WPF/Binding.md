@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-11-28
+updated: 2026-04-06
+---
+
 Perfecto — vamos a recorrer **TODO** lo importante del _binding_ en WPF de forma práctica y completa. Te explico los conceptos, la sintaxis, los modos, los escenarios reales (ViewModel, Commands, Collections), errores comunes, depuración y buenas prácticas. Mucho ejemplo de XAML y C# para que lo puedas copiar y pegar.
 
 ---

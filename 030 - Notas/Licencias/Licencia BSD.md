@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Licencia BSD
 
 Familia de licencias **permisivas** (BSD 2-Clause y BSD 3-Clause). Permiten uso y redistribución con pocas restricciones.

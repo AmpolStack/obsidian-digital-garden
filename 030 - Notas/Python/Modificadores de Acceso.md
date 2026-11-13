@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-03
+---
+
 En [[Python]] no existen formalmente modificadores de acceso, es decir, no existe una barrera real entre el lenguaje y las restricciones de acceso en los objetos del lenguaje, sin embargo, la comunidad de desarrolladores si ha adecuado unos estándares bastante simples en relación a dichas necesidades, estos son los siguientes:
 
 - **Public:** Por defecto en [[Python]] se puede considerar que todas las variables son publicas, al igual que el comportamiento general de todos los objetos.

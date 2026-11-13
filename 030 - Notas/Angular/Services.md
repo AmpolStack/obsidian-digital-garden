@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Services
 
 En [[Angular]], un *service* es una clase reutilizable que centraliza **lógica de negocio, acceso a datos o estado compartido** entre componentes.

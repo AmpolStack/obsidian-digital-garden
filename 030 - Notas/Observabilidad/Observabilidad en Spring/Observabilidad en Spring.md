@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/observabilidad
+- tipo/moc
+created: 2026-06-02
+updated: 2026-06-02
+---
+
 En [[Spring Boot]] la [[Observabilidad]] se desarrolla por medio de estrategias que son estandar, y además haciendo uso de servicios terceros que hoy día son igualmente estandar.
 
 Para implementar una estrategia de observabilidad se deben tener en cuenta varios elementos, como son los siguientes:

@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/moc
+created: 2026-08-14
+updated: 2026-11-13
+---
+
 # Backend
 
 Mapa de contenido del desarrollo del lado del servidor: lógica de negocio, APIs, datos y servicios.

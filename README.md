@@ -1,12 +1,15 @@
 ---
-banner: "[[Document223.png]]"
+estado: semilla
+tags:
+- freelance
+banner: '[[Document223.png]]'
 author: Heyther
 github: github.com/AmpolStack
-tags:
-  - freelance
 banner_position: 26
-publish: true
+created: 2026-08-14
+updated: 2026-11-13
 ---
+
 # digital_garden
 
 Mapa general del vault.

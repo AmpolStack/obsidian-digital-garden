@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-01-31
+updated: 2026-04-06
+---
+
 Esta técnica consiste en realizar un cambio de versionado de forma rápida y parcialmente instantánea entre 2 instancias de una aplicación, donde:
 - ***Blue:*** La versión actual.
 - ***Green:*** La versión con cambios.

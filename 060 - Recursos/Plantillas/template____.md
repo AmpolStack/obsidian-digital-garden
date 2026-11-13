@@ -1,9 +1,13 @@
 ---
-banner: "[[Pasted image 20260826024856.png]]"
+estado: semilla
 tags:
-  - daily
+- daily
+banner: '[[Pasted image 20260826024856.png]]'
 author: Heyther
+created: 2026-08-26
+updated: 2026-08-26
 ---
+
 # Nota del día
 - [[#Puntajes (1-5)|Puntajes (1-5)]]
 - [[#Tareas Completadas|Tareas Completadas]]

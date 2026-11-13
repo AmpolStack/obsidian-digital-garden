@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-07
+updated: 2026-10-07
+---
+
 Vamos con `ViewSet` y `ModelViewSet`. Este es el bloque más importante de DRF: es lo que usarás en el 90% de los casos reales.
 
 ## El problema que resuelven

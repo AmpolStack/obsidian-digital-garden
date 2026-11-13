@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/moc
+created: 2026-01-11
+updated: 2026-10-20
+---
+
 Se define, dentro de contexto de los [[Components]], cómo la posibilidad de cargar las dependencias (`styles`, `scripts`, `fonts`,  `images`, `audio`, `video`) de forma perezosa, `lazy`.
 
 > Así mismo, esto significa que los pipes, directives y componentes dentro de la definición del diferido va cargar de forma perezosa. 

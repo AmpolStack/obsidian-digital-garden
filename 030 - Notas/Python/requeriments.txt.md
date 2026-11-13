@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2026-10-03
+updated: 2026-10-03
+---
+
 Es un archivo que funciona como un equivalente a un `packages.json`, tiene la finalidad de definir los paquetes que usa el proyecto junto con las versiones de los mismos (opcional), un ejemplo de ellos es el siguiente: 
 ```txt
 asgiref==3.12.1

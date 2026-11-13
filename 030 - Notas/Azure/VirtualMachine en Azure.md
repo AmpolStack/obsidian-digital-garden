@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # VirtualMachine en Azure
 
 *Azure Virtual Machines*. Servicio de cómputo **IaaS** que permite crear máquinas virtuales con control total del sistema operativo.

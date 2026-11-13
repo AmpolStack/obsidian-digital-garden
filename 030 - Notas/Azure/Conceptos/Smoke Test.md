@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/infra
+- tipo/concepto
+created: 2026-02-05
+updated: 2026-04-06
+---
+
 El [[Smoke Test]] tiene una filosofía sencilla:
 > Si conectas algo, y sale humo, hay que desconectarlo.
 

@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- recurso
+created: 2025-09-07
+updated: 2026-08-14
+---
+
 Descripción básica de markdown
 
 ---

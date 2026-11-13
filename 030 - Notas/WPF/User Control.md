@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/backend
+- tipo/concepto
+created: 2025-12-01
+updated: 2026-04-06
+---
+
 # **INFORME COMPLETO: UserControls en WPF**
 
 ## **1. 📝 QUÉ ES UN USERCONTROL**

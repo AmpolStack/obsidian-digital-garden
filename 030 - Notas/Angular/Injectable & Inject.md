@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2026-08-14
+updated: 2026-11-12
+---
+
 # Injectable & Inject
 
 Mecanismo de **inyección de dependencias (DI)** de [[Angular]] que permite compartir instancias de [[Services]] sin crearlas manualmente.

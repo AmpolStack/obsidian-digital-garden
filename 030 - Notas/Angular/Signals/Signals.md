@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/moc
+created: 2025-05-17
+updated: 2026-04-06
+---
+
 En [[Angular]] se reconoce una ***Signal*** cómo un valor calculado el cual notifica a sus implementaciones siempre que esta cambie.
 
 ## Writable & Computed

@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/datos
+- tipo/moc
+created: 2026-08-14
+updated: 2026-08-14
+---
+
 # Kafka
 
 Plataforma distribuida de **streaming de eventos** (pub/sub) usada para mensajería, event sourcing y procesamiento en tiempo real.

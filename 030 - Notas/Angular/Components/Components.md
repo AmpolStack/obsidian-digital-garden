@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/moc
+created: 2025-05-17
+updated: 2026-04-06
+---
+
 Un componente se define cómo una pieza de la vista, encargada de las operaciones relacionadas con la lógica detrás de ella, con el decorador `@Component`, esta se compone por 3 partes:
 - Plantilla [[HTML]]
 - Plantilla [[CSS]]

@@ -1,3 +1,11 @@
+---
+estado: semilla
+tags:
+- proyecto
+created: 2026-01-11
+updated: 2026-04-06
+---
+
 <h1>ESTIMACIÓN TOP-DOWN DEL NÚMERO DE USUARIOS FINALES - PROYECCIÓN A 5 AÑOS</h1>
 
 **Sistema Inteligente de Mapas de Calor para Optimización de Espacios Comerciales**

@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/concepto
+created: 2025-05-18
+updated: 2026-04-06
+---
+
 Un model es una azúcar sintáctica entre [[Inputs]] y [[Outputs]] de manera bi-directional entre componentes.
 
 ```ts

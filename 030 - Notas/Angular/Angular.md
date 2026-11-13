@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/frontend
+- tipo/moc
+created: 2025-05-17
+updated: 2026-08-14
+---
+
 # Angular
 
 Framework de desarrollo web de código abierto creado por **Google** para construir SPA con [[Typescript]]. Basado en componentes y compatible con patrones MVC y MVVM.

@@ -1,3 +1,12 @@
+---
+estado: semilla
+tags:
+- stack/observabilidad
+- tipo/concepto
+created: 2026-06-02
+updated: 2026-08-14
+---
+
 La monitorización es el acto consiente de implementar estrategias para perseguir el curso del código en distintos puntos y con distintas naturalezas. 
 
 Ello se logra mediante varios tipos de la misma, los cuales son los siguientes:
