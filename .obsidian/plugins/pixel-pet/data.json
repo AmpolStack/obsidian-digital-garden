@@ -1,0 +1,35 @@
+{
+  "enabled": true,
+  "size": 0,
+  "colorMode": "accent",
+  "customColor": "#e8b84a",
+  "temperament": "own",
+  "mischief": true,
+  "mischiefOften": "sometimes",
+  "nibbleLetters": true,
+  "sleepAfterMinutes": 3,
+  "reducedMotion": "system",
+  "critters": {
+    "fly": {
+      "enabled": true,
+      "words": 40,
+      "tasks": false,
+      "minutes": 0,
+      "pace": "normal"
+    },
+    "cricket": {
+      "enabled": true,
+      "words": 80,
+      "tasks": true,
+      "minutes": 0,
+      "pace": "normal"
+    }
+  },
+  "traits": {
+    "speed": 0.5197766565262381,
+    "aggression": 0.6750555082953793,
+    "awareness": 0.6702624589836843,
+    "endurance": 0.3104899455389144,
+    "metabolism": 0.32928404677436945
+  }
+}

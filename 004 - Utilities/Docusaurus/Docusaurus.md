@@ -1,4 +1,4 @@
-[[Docusaurus]] es un framework web basado en [[React]] creado por *Facebook* para crear **paginas web estáticas** orientadas al mundo de los blogs y la documentación.
+[[Docusaurus]] es un framework web basado en [[003 - Desarrollo/Frontend/React]] creado por *Facebook* para crear **paginas web estáticas** orientadas al mundo de los blogs y la documentación.
 
 Es especialmente útil pues este es relativamente flexible, y permite crear documentación y blogs con base a documentos de [[MARKDOWN]], [[Javascript]] y [[Typescript]], donde los últimos 2 tienen soporte para React con los archivos `.jsx` y `.tsx` respectivamente.
 

@@ -1,0 +1,33 @@
+/* Padding extra hacia abajo */
+.expressive-code .frame pre {
+  padding-bottom: 1.2em !important;
+}
+
+/* El frame es la referencia de posición; el pre no recorta la etiqueta */
+.expressive-code .frame {
+  position: relative;
+}
+.expressive-code .frame pre {
+  position: static !important;
+}
+
+/* Etiqueta del filetype (bloques sin barra) */
+.expressive-code .frame pre[data-language]::before {
+  content: attr(data-language);
+  position: absolute;
+  top: 0.5rem;
+  right: 3.2rem;               /* a la izquierda del botón de copiar */
+  font-size: var(--font-smallest);
+  font-family: var(--font-interface);
+  text-transform: lowercase;
+  color: var(--text-faint);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Bloques de terminal: la etiqueta va dentro de la barra, a la derecha */
+.expressive-code .frame.is-terminal pre[data-language]::before {
+  top: calc(var(--button-spacing) / 2);   /* centro vertical de la barra */
+  transform: translateY(-50%);
+  right: 0.9rem;
+}

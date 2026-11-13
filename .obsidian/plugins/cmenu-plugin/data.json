@@ -37,9 +37,9 @@
       "icon": "code-glyph"
     },
     {
-      "id": "cmenu-plugin:codeblock",
-      "name": "cMenu: Toggle codeblock",
-      "icon": "codeblock-glyph"
+      "id": "pretty-properties:select-banner-image",
+      "name": "Pretty Properties: Select banner image",
+      "icon": "remix-BankCard2Fill"
     }
   ],
   "appendMethod": "workspace",

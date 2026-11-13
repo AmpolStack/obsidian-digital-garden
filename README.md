@@ -1,13 +1,18 @@
 ---
-banner: "[[Captura de pantalla 2025-04-01 124312.png]]"
+banner: "[[Document223.png]]"
 author: Heyther
 github: github.com/AmpolStack
+tags:
+  - freelance
+banner_position: 26
+publish: true
 ---
 # digital_garden
 
 Mapa general del vault.
 
 - [[Personal|Personal]]
+- [[README]]
 - [[Taller Análisis de Arquitecturas de Software|Estudio Varios]]
 - [[Backend|Backend]] · [[Frontend|Frontend]] · [[Infraestructura|Infraestructura]] · [[Monitorización|Monitorización]] · [[Projects|Projects]]
 - [[Utilities|Utilities]]

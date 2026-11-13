@@ -1,0 +1,154 @@
+/* ============================================
+   Tablas estilo DeepSeek — cuadrícula interna, sin bordes externos
+   ============================================ */
+
+/* --- Tabla base --- */
+.markdown-rendered table,
+.markdown-preview-view table,
+.markdown-source-view.mod-cm6 .cm-table-widget table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  border: none;
+  background: transparent;
+  width: 100%;
+  margin: 1em 0;
+  line-height: 1.5;
+  table-layout: auto;
+  font-size: inherit;
+}
+
+/* --- Celdas: cuadrícula interior --- */
+.markdown-rendered table th,
+.markdown-rendered table td,
+.markdown-preview-view table th,
+.markdown-preview-view table td,
+.cm-table-widget table th,
+.cm-table-widget table td {
+  padding: 9px 14px;
+  background: transparent !important;
+  border: none;
+  border-right:  1px solid var(--background-modifier-border);
+  border-bottom: 1px solid var(--background-modifier-border);
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.5;
+  font-size: inherit;
+
+  /* Normalización del contenido */
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: break-word;
+  hyphens: none;
+  font-variant-numeric: tabular-nums;
+  text-wrap: pretty;
+}
+
+.markdown-rendered table thead th,
+.markdown-preview-view table thead th,
+.cm-table-widget table thead th {
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+/* --- Quita bordes externos (última columna y última fila) --- */
+.markdown-rendered table th:last-child,
+.markdown-rendered table td:last-child,
+.markdown-preview-view table th:last-child,
+.markdown-preview-view table td:last-child,
+.cm-table-widget table th:last-child,
+.cm-table-widget table td:last-child {
+  border-right: none;
+}
+
+.markdown-rendered table tr:last-child td,
+.markdown-preview-view table tr:last-child td,
+.cm-table-widget table tr:last-child td {
+  border-bottom: none;
+}
+
+/* --- Anula fondos de temas --- */
+.markdown-rendered table tbody tr,
+.markdown-rendered table tbody tr:nth-child(even),
+.markdown-rendered table tbody tr:hover,
+.markdown-preview-view table tbody tr,
+.markdown-preview-view table tbody tr:nth-child(even),
+.markdown-preview-view table tbody tr:hover,
+.cm-table-widget table tbody tr,
+.cm-table-widget table tbody tr:nth-child(even),
+.cm-table-widget table tbody tr:hover {
+  background: transparent !important;
+}
+
+/* --- Contenido de celdas sin márgenes parásitos --- */
+.markdown-rendered table td p,
+.markdown-rendered table th p,
+.markdown-preview-view table td p,
+.markdown-preview-view table th p,
+.cm-table-widget table td p,
+.cm-table-widget table th p {
+  margin: 0;
+}
+
+.markdown-rendered table td ul,
+.markdown-rendered table td ol,
+.markdown-preview-view table td ul,
+.markdown-preview-view table td ol,
+.cm-table-widget table td ul,
+.cm-table-widget table td ol {
+  margin: 0;
+  padding-left: 1.2em;
+}
+
+.markdown-rendered table td code,
+.markdown-rendered table th code,
+.markdown-preview-view table td code,
+.markdown-preview-view table th code,
+.cm-table-widget table td code,
+.cm-table-widget table th code {
+  white-space: nowrap;
+  word-break: keep-all;
+}
+
+/* --- Alineación desde Markdown --- */
+.markdown-rendered table th[align="center"],
+.markdown-rendered table td[align="center"] { text-align: center; }
+.markdown-rendered table th[align="right"],
+.markdown-rendered table td[align="right"]  { text-align: right; }
+
+/* ============================================
+   BOTONES "+" DE FILA / COLUMNA (Live Preview)
+   Pintados con el accent color de Obsidian
+   ============================================ */
+
+/* --- Fondo + icono del botón "+" --- */
+.cm-table-widget .table-col-btn,
+.cm-table-widget .table-row-btn,
+.markdown-source-view.mod-cm6 .table-col-btn,
+.markdown-source-view.mod-cm6 .table-row-btn,
+.cm-table-widget [class*="table-col-btn"],
+.cm-table-widget [class*="table-row-btn"] {
+  background-color: var(--color-accent) !important;
+  color:            var(--text-on-accent, #fff) !important;
+  border-color:     var(--color-accent) !important;
+  box-shadow: none !important;
+  opacity: 0.85;
+  transition: opacity 0.15s ease, filter 0.15s ease;
+}
+
+/* --- Hover: un poco más vivo --- */
+.cm-table-widget .table-col-btn:hover,
+.cm-table-widget .table-row-btn:hover,
+.markdown-source-view.mod-cm6 .table-col-btn:hover,
+.markdown-source-view.mod-cm6 .table-row-btn:hover,
+.cm-table-widget [class*="table-col-btn"]:hover,
+.cm-table-widget [class*="table-row-btn"]:hover {
+  opacity: 1;
+  filter: brightness(1.1);
+}
+
+/* --- Icono SVG dentro del botón --- */
+.cm-table-widget .table-col-btn svg,
+.cm-table-widget .table-row-btn svg {
+  color: var(--text-on-accent, #fff) !important;
+  stroke: var(--text-on-accent, #fff) !important;
+}

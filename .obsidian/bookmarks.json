@@ -9,6 +9,19 @@
       "type": "folder",
       "ctime": 1786765250137,
       "path": "001 - Personal"
+    },
+    {
+      "type": "group",
+      "ctime": 1794519950417,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1794519954433,
+          "path": "README.md",
+          "title": ""
+        }
+      ],
+      "title": "nose"
     }
   ]
 }
