@@ -1,7 +1,7 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- estudio
+  - type/reference
 created: 2025-10-23
 updated: 2026-08-14
 ---
