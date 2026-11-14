@@ -1,9 +1,9 @@
 ---
-estado: Borrador fundacional
+estado: growing
 tags:
-- proyecto
-banner: '[[banner-black.png]]'
-version: '5.0'
+  - type/project
+banner: "[[banner-black.png]]"
+version: "5.0"
 github: github.com/epora-erp
 created: 2026-10-20
 updated: 2026-10-27

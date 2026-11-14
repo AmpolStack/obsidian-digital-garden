@@ -1,7 +1,7 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- proyecto
+  - type/project
 created: 2026-04-13
 updated: 2026-04-20
 ---
