@@ -1,8 +1,8 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- Infrastructure
-- Documentation
+  - stack/infra
+  - type/reference
 banner: https://i.pinimg.com/736x/08/ee/9a/08ee9a48582e0902d85b2494d84be8a4.jpg
 created: 2026-11-12
 updated: 2026-11-13

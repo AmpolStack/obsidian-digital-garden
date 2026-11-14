@@ -1,8 +1,8 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- daily
-banner: '[[Pasted image 20260826024856.png]]'
+  - journal
+banner: "[[Pasted image 20260826024856.png]]"
 author: Heyther
 created: 2026-08-26
 updated: 2026-08-26

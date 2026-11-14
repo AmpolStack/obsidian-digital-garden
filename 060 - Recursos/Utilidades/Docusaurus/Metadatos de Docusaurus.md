@@ -1,7 +1,7 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- recurso
+  - type/reference
 created: 2026-08-14
 updated: 2026-08-14
 ---

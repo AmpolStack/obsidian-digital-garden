@@ -1,7 +1,7 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- recurso
+  - type/reference
 banner: https://i.pinimg.com/736x/75/6c/04/756c040655dec5570c5ddb73990c4ce5.jpg
 banner_position: 11
 created: 2026-11-12

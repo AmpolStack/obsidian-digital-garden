@@ -1,10 +1,9 @@
 ---
-estado: semilla
-tags:
-- tipo/moc
-banner: https://i.pinimg.com/1200x/25/d7/8c/25d78c90b13895b44771641300a1c918.jpg
+estado: seed
+tags: [type/moc]
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-11-13
+banner: https://i.pinimg.com/1200x/25/d7/8c/25d78c90b13895b44771641300a1c918.jpg
 ---
 
 Basado en [[Linux]] evidentemente, es una distribución de código abierto (justamente pq está basada en GNU) que está centrada principalmente en una filosofía sobre la simplicidad.
