@@ -3,6 +3,7 @@
   "handleColor": "#8a8a8a",
   "handleVisibility": "hover",
   "handleIcon": "grip-dots",
+  "customHandleIcon": "grip-vertical",
   "handleSize": 20,
   "indicatorColorMode": "theme",
   "indicatorColor": "#7a7a7a",
@@ -16,7 +17,39 @@
   "mobileDragModeToggleEnabled": true,
   "enableBlockSelectionHighlight": true,
   "selectionVisualStyle": "subtle",
-  "handleHorizontalOffsetPx": -8,
+  "handleHorizontalOffsetPx": 0,
   "handleGutterPosition": "left",
-  "schemaVersion": 7
+  "customBlockStyles": [],
+  "blockMenuOrders": {
+    "root": [
+      "paragraph",
+      "heading",
+      "list",
+      "quote",
+      "callout",
+      "code-block",
+      "math-block",
+      "custom"
+    ],
+    "heading": [
+      "heading-1",
+      "heading-2",
+      "heading-3",
+      "heading-4",
+      "heading-5",
+      "heading-6"
+    ],
+    "list": [
+      "list-unordered",
+      "list-ordered",
+      "list-task"
+    ],
+    "callout": [
+      "callout-note",
+      "callout-tip",
+      "callout-warning"
+    ],
+    "custom": []
+  },
+  "schemaVersion": 13
 }

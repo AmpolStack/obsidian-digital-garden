@@ -1,0 +1,40 @@
+{
+  "showGettingStartedBanner": false,
+  "hasMigratedDailyNoteSettings": true,
+  "hasMigratedWeeklyNoteSettings": true,
+  "daily": {
+    "enabled": true,
+    "format": "YYYY/MM/YYYY-MM-DD",
+    "folder": "020 - Diario",
+    "template": "060 - Recursos/Plantillas/Plantilla Diaria",
+    "openAtStartup": false
+  },
+  "weekly": {
+    "enabled": true,
+    "format": "gggg-[W]ww",
+    "folder": "020 - Diario/Semanas",
+    "template": "060 - Recursos/Plantillas/Plantilla Semanal",
+    "openAtStartup": false
+  },
+  "monthly": {
+    "enabled": false,
+    "format": "YYYY-MM",
+    "folder": "",
+    "template": "",
+    "openAtStartup": false
+  },
+  "quarterly": {
+    "enabled": false,
+    "format": "YYYY-[Q]Q",
+    "folder": "",
+    "template": "",
+    "openAtStartup": false
+  },
+  "yearly": {
+    "enabled": false,
+    "format": "YYYY",
+    "folder": "",
+    "template": "",
+    "openAtStartup": false
+  }
+}

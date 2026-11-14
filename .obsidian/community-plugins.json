@@ -3,7 +3,6 @@
   "pretty-properties",
   "obsidian-linter",
   "omnisearch",
-  "calendar",
   "obsidian-dashing-cursor",
   "obsidian-git",
   "homepage",
@@ -15,5 +14,11 @@
   "obsidian-style-settings",
   "shiki-highlighter",
   "table-editor-obsidian",
-  "pixel-pet"
+  "pixel-pet",
+  "clear-unused-images-plus",
+  "contribution-graph",
+  "dataview",
+  "tasknotes",
+  "calendar",
+  "periodic-notes"
 ]

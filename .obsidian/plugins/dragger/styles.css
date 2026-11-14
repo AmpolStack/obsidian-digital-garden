@@ -22,6 +22,28 @@
     overflow: visible;
 }
 
+/* A lone overlay handle gutter should preserve the original text edge.
+   Keep Obsidian's native spacing when line numbers or other gutters exist. */
+.markdown-source-view.mod-cm6 .cm-editor.d-root-editor .cm-gutters:has(> .md-dragger-gutter:only-child) {
+    margin-inline-end: 0;
+}
+
+/* Obsidian turns a card iframe's scroller into a column and inserts spacers,
+   which stacks the gutter above the lines. Cards use the same row as the
+   main editor. !important wins over app.css copied into the iframe later. */
+.markdown-source-view.mod-inside-iframe > .cm-editor > .cm-scroller {
+    flex-direction: row !important;
+    padding-block: var(--size-4-4);
+}
+
+.markdown-source-view.mod-inside-iframe > .cm-editor > .cm-scroller::before,
+.markdown-source-view.mod-inside-iframe > .cm-editor > .cm-scroller::after {
+    content: none !important;
+    display: none !important;
+    flex: none;
+    min-height: 0;
+}
+
 /* Adapter gutter — zero-width overlay layout for Obsidian. */
 .markdown-source-view.mod-cm6 .cm-editor.d-root-editor .cm-gutter.md-dragger-gutter {
     flex: 0 0 0;
@@ -47,11 +69,28 @@
     text-align: center;
 }
 
+/* Pop-out documents are quirks mode: a line whose only box is an inline-flex
+   drops the line-height strut, so vertical-align: middle has nothing to align
+   to. The handle box is that strut — one line high, at the top of the cell
+   (wrapped lines stay below it). 1lh is the line-height already on the cell. */
 .markdown-source-view.mod-cm6 .cm-editor.d-root-editor .cm-gutter.md-dragger-gutter .cm-gutterElement > .md-dragger-handle {
-    display: inline-flex;
-    vertical-align: middle;
-    transform: translateX(calc(var(--d-handle-horizontal-offset-px, 0px) - 50%));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 1lh;
+    transform: translateX(
+        calc(var(--d-handle-horizontal-offset-px, 0px) + var(--d-handle-text-offset, 0px) + var(--d-handle-edge-shift, -100%))
+    );
     pointer-events: auto;
+}
+
+.markdown-source-view.mod-cm6 .cm-editor.d-root-editor .cm-gutters-before .md-dragger-gutter {
+    --d-handle-edge-shift: calc(-100% - var(--d-collapse-indicator-offset, 0px));
+}
+
+.markdown-source-view.mod-cm6 .cm-editor.d-root-editor .cm-gutters-after .md-dragger-gutter {
+    --d-handle-edge-shift: 0%;
+    --d-handle-text-offset: 0px;
 }
 
 /* Obsidian opens a nested CM6 editor inside a focused table cell (Live
@@ -87,6 +126,7 @@
 }
 
 .md-dragger-handle.is-selected .d-handle-core {
+    mask: none;
     position: relative;
     width: 14px;
     height: 14px;
@@ -150,6 +190,21 @@
 /* 手柄图标样式：方块 */
 [data-d-handle-icon="square"] .d-handle-core {
     border-radius: 2px;
+}
+
+[data-d-handle-icon="custom"] .d-handle-core {
+    width: var(--d-grip-dots-core-size, 16px);
+    height: var(--d-grip-dots-core-size, 16px);
+    border-radius: 0;
+    background: currentColor;
+    box-shadow: none;
+    mask: var(--d-custom-handle-icon) center / contain no-repeat;
+}
+
+.d-handle-icon-suggestion {
+    display: flex;
+    align-items: center;
+    gap: 8px;
 }
 
 .markdown-source-view.mod-cm6 .cm-editor.d-root-editor {
@@ -286,7 +341,7 @@ body.d-mobile-gesture-lock .markdown-source-view.mod-cm6 .cm-editor.d-root-edito
     position: absolute;
     z-index: 2;
     left: var(--d-seam-left, 0px);
-    width: var(--d-seam-width, auto);
+    right: 0;
     height: 2px;
     border-radius: 2px;
     background: var(--d-drop-indicator-color, var(--d-drag-source-border, var(--interactive-accent)));
@@ -391,4 +446,18 @@ body.d-mobile-gesture-lock .markdown-source-view.mod-cm6 .cm-editor.d-root-edito
 .d-theme-accent-probe {
     display: none;
     background-color: var(--interactive-accent);
+}
+
+/* Canvas cards: the editor fills the card's iframe, so a handle left of
+   the text would overhang the card's edge and be clipped. The host marks card
+   editors and sets --d-gutter-left (the gutter's distance from the editor's
+   left edge); the handle's left edge stays inside, shifted only as far as
+   needed. The text doesn't move. */
+.markdown-source-view.mod-cm6 .cm-editor.d-root-editor[data-d-card-editor] .cm-gutter.md-dragger-gutter .cm-gutterElement > .md-dragger-handle {
+    transform: translateX(
+        max(
+            calc(var(--d-handle-horizontal-offset-px, 0px) + var(--d-handle-text-offset, 0px) + var(--d-handle-edge-shift, -100%)),
+            calc(-1 * var(--d-gutter-left))
+        )
+    );
 }
