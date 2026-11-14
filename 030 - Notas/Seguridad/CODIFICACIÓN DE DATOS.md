@@ -1,8 +1,8 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- stack/seguridad
-- tipo/concepto
+  - stack/seguridad
+  - type/concept
 created: 2026-01-11
 updated: 2026-11-12
 ---

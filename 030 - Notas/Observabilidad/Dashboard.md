@@ -1,8 +1,8 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- stack/observabilidad
-- tipo/concepto
+  - stack/observabilidad
+  - type/concept
 created: 2026-08-14
 updated: 2026-08-14
 ---

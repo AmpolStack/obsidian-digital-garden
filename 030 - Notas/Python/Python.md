@@ -1,8 +1,8 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- stack/backend
-- tipo/moc
+  - stack/backend
+  - type/moc
 created: 2026-10-03
 updated: 2026-10-03
 ---

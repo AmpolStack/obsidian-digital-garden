@@ -1,12 +1,10 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- stack/infra
-- tipo/concepto
+  - stack/infra
+  - type/concept
 created: 2026-05-02
 updated: 2026-05-02
----
-
 ---
 
 # Tutorial completo de RustFS (2026)

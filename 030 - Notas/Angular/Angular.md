@@ -1,8 +1,8 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- stack/frontend
-- tipo/moc
+  - stack/frontend
+  - type/moc
 created: 2025-05-17
 updated: 2026-08-14
 ---

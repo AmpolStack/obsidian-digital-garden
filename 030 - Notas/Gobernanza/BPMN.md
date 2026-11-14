@@ -1,7 +1,7 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- tipo/concepto
+  - type/concept
 created: 2026-01-11
 updated: 2026-04-06
 ---

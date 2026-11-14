@@ -1,8 +1,8 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- stack/datos
-- tipo/concepto
+  - stack/datos
+  - type/concept
 created: 2025-09-21
 updated: 2026-06-22
 ---

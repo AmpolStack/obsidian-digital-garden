@@ -1,8 +1,8 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- stack/frontend
-- tipo/concepto
+  - stack/frontend
+  - type/concept
 created: 2026-08-14
 updated: 2026-11-12
 ---
