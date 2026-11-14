@@ -1,7 +1,7 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- diario
+  - type/moc
 created: 2026-08-14
 updated: 2026-08-26
 ---
@@ -11,7 +11,7 @@ updated: 2026-08-26
 Mapa de contenido personal.
 
 ## Notas
-- [[Daily_______________________________]] — registro diario.
+- [[Daily Plan]] — registro diario.
 - [[Metas]] — metas y compras.
 - [[Checklist reinstalación]] — checklist de software y cuentas al reinstalar.
 

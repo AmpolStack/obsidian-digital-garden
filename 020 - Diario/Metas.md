@@ -1,7 +1,7 @@
 ---
-estado: semilla
+estado: seed
 tags:
-- diario
+  - type/reference
 created: 2026-01-11
 updated: 2026-07-16
 ---

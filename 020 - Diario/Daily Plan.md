@@ -1,17 +1,12 @@
 ---
-estado: semilla
-tags:
-- personal
-- daily
-- recursos
-banner: '[[Pasted image 20260826022401.png]]'
+estado: seed
+tags: [journal, type/reference]
+created: 2026-01-29
+updated: 2026-11-13
+banner: "[[Pasted image 20260826022401.png]]"
 author: Heyther
 github: github.com/AmpolStack
-created: 2026-01-29
-updated: 2026-08-26
 ---
-
-# Daily Plan
 El presente archivo comprende el planteamiento hecho para el diario vivir de mi persona, el cual se compone de los siguiente items:
 - [[#1. Estructura|1. Estructura]]
 	- [[#1. Estructura#Dia fuerte (L, M, J, V)|Dia fuerte (L, M, J, V)]]
