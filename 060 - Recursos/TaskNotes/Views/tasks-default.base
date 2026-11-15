@@ -255,7 +255,7 @@ views:
     name: Todas las completadas hoy
     filters:
       and:
-        - completedDate == "2026-11-14"
+        - "completedDate.date() "
     subGroup: note.status
   - type: tasknotesTaskList
     name: Todas las pendientes para mañana

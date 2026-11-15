@@ -17,15 +17,23 @@ banner_position: 22
 - **Puntaje de energía**:
 - **Puntaje de satisfacción**:
 
-## Tareas completadas
-
 ## Cosas que funcionaron
 
 ## Cosas que no funcionaron
 
-## Pendiente para mañana
-- [ ]
-
 ## Observaciones
 
 ## Comentario del día
+
+## Panel del día
+
+#### Terminadas hoy
+![[060 - Recursos/TaskNotes/Views/daily-dashboard.base#Completadas hoy]]
+
+---
+#### Pendientes
+![[060 - Recursos/TaskNotes/Views/daily-dashboard.base#Pendientes]]
+
+---
+#### Notas creadas hoy
+![[060 - Recursos/TaskNotes/Views/daily-dashboard.base#Notas creadas hoy]]

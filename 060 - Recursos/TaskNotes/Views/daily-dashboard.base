@@ -1,0 +1,63 @@
+views:
+  - type: tasknotesTaskList
+    name: Completadas hoy
+    filters:
+      and:
+        - file.hasTag("task")
+        - completedDate.isEmpty() == false
+        - date(completedDate).format("YYYY-MM-DD") == today().format("YYYY-MM-DD")
+    order:
+      - file.name
+      - status
+      - priority
+      - completedDate
+      - projects
+    sort:
+      - property: completedDate
+        direction: DESC
+    image: note.banner
+    imageAspectRatio: 0.6
+    cardSize: 200
+  - type: tasknotesTaskList
+    name: Pendientes
+    filters:
+      and:
+        - file.hasTag("task")
+        - or:
+            - and:
+                - recurrence.isEmpty()
+                - status != "done"
+            - and:
+                - recurrence.isEmpty() == false
+                - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
+    order:
+      - file.name
+      - status
+      - priority
+      - due
+      - scheduled
+      - projects
+    sort:
+      - property: due
+        direction: ASC
+    image: note.banner
+    imageAspectRatio: 0.6
+    cardSize: 200
+  - type: cards
+    name: Notas creadas hoy
+    filters:
+      and:
+        - file.ext == "md"
+        - '!file.hasTag("task")'
+        - '!file.hasTag("journal")'
+        - file.ctime.format("YYYY-MM-DD") == today().format("YYYY-MM-DD")
+    order:
+      - file.name
+      - file.folder
+      - file.tags
+    sort:
+      - property: file.ctime
+        direction: DESC
+    image: note.banner
+    imageAspectRatio: 0.4
+    cardSize: 200
