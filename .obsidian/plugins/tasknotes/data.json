@@ -301,15 +301,7 @@
   "apiAuthToken": "",
   "enableMCP": false,
   "webhooks": [],
-  "userFields": [
-    {
-      "id": "field_estado",
-      "displayName": "Estado de la nota",
-      "key": "estado",
-      "type": "text",
-      "defaultValue": "seed"
-    }
-  ],
+  "userFields": [],
   "modalFieldsConfig": {
     "version": 1,
     "fields": [
@@ -412,16 +404,6 @@
         "visibleInCreation": true,
         "visibleInEdit": true,
         "order": 1,
-        "enabled": true
-      },
-      {
-        "id": "field_estado",
-        "fieldType": "user",
-        "group": "custom",
-        "displayName": "Estado de la nota",
-        "visibleInCreation": true,
-        "visibleInEdit": true,
-        "order": 0,
         "enabled": true
       }
     ],

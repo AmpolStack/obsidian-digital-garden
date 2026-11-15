@@ -111,10 +111,105 @@
   "hidePropTitle": false,
   "hideAddPropertyButton": false,
   "dontShowColorMigrationMessage": false,
-  "propertyColors": {},
+  "propertyColors": {
+    "status": {
+      "seed": {
+        "pillColor": "default",
+        "textColor": "default"
+      },
+      "growing": {
+        "pillColor": "default",
+        "textColor": "default"
+      },
+      "evergreen": {
+        "pillColor": "default",
+        "textColor": "default"
+      },
+      "proposed": {
+        "pillColor": "purple",
+        "textColor": "purple"
+      },
+      "accepted": {
+        "pillColor": "purple",
+        "textColor": "purple"
+      },
+      "rejected": {
+        "pillColor": "purple",
+        "textColor": "purple"
+      },
+      "superseded": {
+        "pillColor": "purple",
+        "textColor": "purple"
+      },
+      "deprecated": {
+        "pillColor": "purple",
+        "textColor": "purple"
+      },
+      "none": {
+        "pillColor": "yellow",
+        "textColor": "yellow"
+      },
+      "open": {
+        "pillColor": "yellow",
+        "textColor": "yellow"
+      },
+      "in-progress": {
+        "pillColor": "yellow",
+        "textColor": "yellow"
+      },
+      "done": {
+        "pillColor": "yellow",
+        "textColor": "yellow"
+      }
+    }
+  },
   "propertyColorSettingRevealed": "",
   "coverClassesMigrated2": true,
-  "propertySelectOptions": {},
+  "propertySelectOptions": {
+    "status": [
+      {
+        "path": "010 - Inbox/task",
+        "options": [
+          "none",
+          "open",
+          "in-progress",
+          "done"
+        ]
+      },
+      {
+        "path": "040 - Proyectos",
+        "options": [
+          "none",
+          "open",
+          "in-progress",
+          "done"
+        ]
+      },
+      {
+        "path": "030 - Notas/Arquitectura/ADRs",
+        "options": [
+          "proposed",
+          "accepted",
+          "rejected",
+          "superseded",
+          "deprecated"
+        ]
+      },
+      {
+        "path": "/",
+        "options": [
+          "seed",
+          "growing",
+          "evergreen",
+          "proposed",
+          "accepted",
+          "rejected",
+          "superseded",
+          "deprecated"
+        ]
+      }
+    ]
+  },
   "enablePropertySearch": true,
   "enableSetNNColors": false,
   "enableSetPPColorsFromNN": false,

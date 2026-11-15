@@ -56,7 +56,7 @@
     "yaml-key-sort": {
       "enabled": true,
       "yaml-key-priority-sort-order": [
-        "estado",
+        "status",
         "tags",
         "created",
         "updated"
