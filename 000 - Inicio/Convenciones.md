@@ -1,5 +1,5 @@
 ---
-estado: evergreen
+status: evergreen
 tags: [type/reference]
 created: 2026-11-12
 updated: 2026-11-13
@@ -144,7 +144,7 @@ En *Files & Links → Excluded files* puedes añadir `_private` para sacarlo del
 
 ```yaml
 ---
-estado: seed           # seed | growing | evergreen
+status: seed           # ver la tabla de valores (§ 8.1)
 tags:
   - stack/backend
   - type/concept
@@ -153,8 +153,25 @@ updated: 2026-11-13
 ---
 ```
 
-- `estado` y `tags` son **manuales**: el estado se elige, los tags se infieren de la carpeta y del tipo de nota.
+- `status` y `tags` son **manuales**: el estado se elige, los tags se infieren de la carpeta y del tipo de nota.
 - `created` / `updated` se pueden **automatizar**: el plugin **Linter** (regla `yaml-timestamp`, con *Lint on save*) o **Update time on edit** los mantienen al guardar. Obsidian, por sí solo, no los rellena.
+
+#### La propiedad `status`: una sola, con todos los valores
+
+Existe **una única propiedad `status`**. Todos los valores conviven en ella; lo que cambia según el dominio (nota, ADR o tarea) es el conjunto de valores que le aplican:
+
+| Dominio | Valores | Significado | Color |
+| --- | --- | --- | --- |
+| **Nota** (madurez) | `seed` → `growing` → `evergreen` | idea → en desarrollo → estable y fiable | blanco/neutro |
+| **ADR** (decisión) | `proposed`, `accepted`, `rejected`, `superseded`, `deprecated` | ciclo de vida de una decisión arquitectónica | morado |
+| **Tarea** (avance) | `none`, `open`, `in-progress`, `done` | pendiente → en curso → hecha | amarillo |
+
+Cómo se distingue el dominio de cada valor:
+
+- **Por tag y carpeta:** las tareas llevan el tag `task` (carpetas `010 - Inbox/task` y `040 - Proyectos`); los ADR llevan `type/adr` y viven en `030 - Notas/Arquitectura/ADRs`; el resto de notas usan su `type/*` normal.
+- **Por color (plugin *pretty-properties*):** **un color por dominio**. Notas = blanco/neutro, ADR = morado, tareas = amarillo. Además, los **botones de selección** de la propiedad muestran solo los valores del dominio de la carpeta (p. ej. en `010 - Inbox/task` solo `none/open/in-progress/done`).
+
+> Una sola propiedad, varios vocabularios. No crear `estado`, `taskStatus` ni variantes: **todo va en `status`**.
 
 ### 8.2 Frontmatter de una tarea
 
@@ -185,7 +202,7 @@ Ver [[Tareas y Bitácora]].
 ### 9.2 Semanal
 
 1. Vaciar `010 - Inbox` (cada captura a su carpeta).
-2. Revisar las notas con `estado: seed` y madurar una o dos.
+2. Revisar las notas con `status: seed` y madurar una o dos.
 3. Archivar lo terminado en `080 - Archivo`.
 4. Actualizar `Metas.md`.
 5. Revisar que las tareas tengan fecha y proyecto.
@@ -197,7 +214,7 @@ Ver [[Tareas y Bitácora]].
 --- 
 ## 11. Checklist de arranque
 
-- [x] Propiedades añadidas a todas las notas: `estado`, `tags`, `created`, `updated`.
+- [x] Propiedades añadidas a todas las notas: `status`, `tags`, `created`, `updated`.
 - [x] Estructura numerada (`000`–`080`) y `_private/` creadas.
 - [x] `_private/` añadida al `.gitignore`.
 - [x] `attachmentFolderPath` = `070 - Media`; nuevas notas en `010 - Inbox`.
@@ -207,7 +224,7 @@ Ver [[Tareas y Bitácora]].
 - [x] **TaskNotes 4.18.2** instalado; tareas nuevas en `010 - Inbox/task/YYYY/MM`, plantilla de cuerpo configurada.
 - [x] **Plantilla de tarea real** creada en `060 - Recursos/TaskNotes/Templates/Task.md` (con `tags: [task]`; es la que usa TaskNotes al crear cada tarea).
 - [x] **Tags migrados a inglés**: `tipo/*` → `type/*`, `semanal` → `weekly`, `daily` → `journal`, y todos los heredados a la taxonomía.
-- [x] **`estado` en inglés**: `seed` / `growing` / `evergreen`.
+- [x] **`status` unificado**: `estado` → `status`. Una sola propiedad con todos los valores (madurez + ADR + tareas); colores y botones por dominio con *pretty-properties*.
 - [ ] `010 - Inbox/` con su nota índice y vaciada.
 - [ ] **Rotar la semilla de MetaMask** (sigue en el historial de git) y limpiar credenciales.
 - [x] Vistas duplicadas de `060 - Recursos/Vistas/` eliminadas (TaskNotes usa `060 - Recursos/TaskNotes/Views/`).

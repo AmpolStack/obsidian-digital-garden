@@ -1,7 +1,7 @@
 ---
 created: 2026-11-13
 updated: 2026-11-13
-estado: seed
+status: seed
 author: Heyther
 icon: lucide-book-key
 tags:
@@ -21,7 +21,6 @@ TaskNotes escribe este frontmatter por ti; no lo teclees a mano:
 
 ```yaml
 ---
-estado: seed            # madurez de la nota (se escribe solo; ver abajo)
 tags:
   - task
 status: open            # none | open | in-progress | done
@@ -39,7 +38,7 @@ updated: 2026-11-13
 ```
 
 - **`status`** y **`priority`** usan los valores por defecto de TaskNotes. Si prefieres `todo/doing/done`, se renombran en *Ajustes → TaskNotes → Propiedades de tareas*.
-- **`estado`** lo añade TaskNotes automáticamente con valor `seed` (configurado como campo de usuario *Estado de la nota*). Así las tareas cumplen la regla "toda nota lleva `estado`". No lo confundas con `status`: `status` es el avance de la tarea; `estado` es la madurez de la nota.
+- **`status`** es el avance de la tarea (`none`/`open`/`in-progress`/`done`). Es la **misma** propiedad que en el resto del vault: en una nota vale la madurez (`seed`/`growing`/`evergreen`) y en un ADR el ciclo de decisión (`proposed`/`accepted`/…). No existe una propiedad `estado` aparte.
 - **`created` / `updated`** los escribe TaskNotes (sus campos *Date Created / Date Modified* están remapeados a esas claves). Coinciden con los del resto del vault, así que el Linter no los pisa.
 - **`projects`** son **enlaces** a notas reales del vault: cualquier nota puede ser proyecto.
 - Las tareas llevan el tag `task`; el resto de tags del vault (`stack/*`, `type/*`) siguen aplicando.
@@ -92,7 +91,6 @@ TaskNotes lo usa al crear cada tarea (lo apunta en *Ajustes → TaskNotes → Va
 
 ```markdown
 ---
-estado: seed
 tags:
   - task
 ---

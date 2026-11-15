@@ -1,5 +1,5 @@
 ---
-estado: seed
+status: seed
 tags: [type/reference]
 created: 2026-11-13
 updated: 2026-11-13
@@ -116,7 +116,7 @@ Toda nota —incluidas las tareas— lleva estas cuatro propiedades:
 
 ```yaml
 ---
-estado: seed           # seed | growing | evergreen
+status: seed           # ver [[Convenciones]] § 8.1
 tags:
   - stack/backend
   - type/concept
@@ -125,12 +125,12 @@ updated: 2026-11-13
 ---
 ```
 
-- **`estado`** describe la **madurez** de la nota: `seed` (idea), `growing` (en desarrollo), `evergreen` (estable y fiable).
+- **`status`** es la propiedad de estado. Para una nota describe la **madurez**: `seed` (idea), `growing` (en desarrollo), `evergreen` (estable y fiable). Los ADR usan el ciclo de decisión y las tareas su avance, todo en la misma propiedad. Detalle en [[Convenciones]] § 8.1.
 - **`tags`** son la **vista transversal** (`stack/*` para el dominio, `type/*` para la naturaleza). Detalle en [[Uso de Tags]].
 - **`created` / `updated`** los mantiene el plugin **Linter** al guardar; no se escriben a mano.
 
-### 4.2 `estado` es una propiedad, no un tag
+### 4.2 `status` es una propiedad, no un tag
 
-`estado` **nunca** se escribe como `#seed` o `#evergreen`: es una propiedad del frontmatter. Los tags sirven para *cortar* el vault; `estado` para *madurar* una nota. Son cosas distintas y no se mezclan.
+`status` **nunca** se escribe como `#seed` o `#evergreen`: es una propiedad del frontmatter. Los tags sirven para *cortar* el vault; `status` para *estados* de la nota. Son cosas distintas y no se mezclan.
 
-> Las notas de tarea son la única particularidad: TaskNotes añade `estado: seed` y su propio `status`. Ver la [sección 6.2](#6.2-frontmatter-de-una-tarea).
+> **Una sola propiedad, varios vocabularios.** `status` reúne la madurez de la nota (`seed`/`growing`/`evergreen`), el ciclo de un ADR (`proposed`/`accepted`/`rejected`/`superseded`/`deprecated`) y el avance de una tarea (`none`/`open`/`in-progress`/`done`). No existe `estado`. Ver [[Convenciones]] § 8.1 y [[Tareas y Bitácora]].

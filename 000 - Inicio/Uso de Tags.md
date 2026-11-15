@@ -1,5 +1,5 @@
 ---
-estado: seed
+status: seed
 tags: [type/reference]
 created: 2026-11-13
 updated: 2026-11-13
@@ -41,6 +41,7 @@ Un tag **no** es una segunda jerarquía de carpetas. Son **pocos, transversales 
 | `#type/reference`      | Enlaces y docs externas           |
 | `#type/project`        | Nota de proyecto (`040 - Proyectos`) |
 | `#type/meeting`        | Nota de reunión                   |
+| `#type/adr`            | Architecture Decision Record (decisión arquitectónica) |
 
 > **Tags especiales (sin familia).** Algunos tags no llevan prefijo porque identifican un *mecanismo*, no un tema:
 > - **`task`** → lo usa TaskNotes para identificar tareas. Toda nota con `tags: [task]` aparece en las vistas de tareas.
@@ -50,9 +51,11 @@ Un tag **no** es una segunda jerarquía de carpetas. Son **pocos, transversales 
 >
 > El vault **ya no usa tags heredados**: todo está en `stack/*`, `type/*` o en los especiales de arriba.
 
-**Familia 3: el estado es una *propiedad*, no un tag.**
+**Familia 3: el estado es una *propiedad* (`status`), no un tag.**
 
-La madurez de la nota se guarda en la propiedad `estado`, con uno de estos valores:
+El estado vive en la propiedad `status`. Es **una sola propiedad** con todos los valores estandarizados, agrupados por tipo de nota. El **color** identifica el tipo: blanco/neutro = nota, morado = ADR, amarillo = tarea.
+
+**Notas (madurez)** — color blanco/neutro:
 
 | Valor       | Significado               |
 | ----------- | ------------------------- |
@@ -60,7 +63,26 @@ La madurez de la nota se guarda en la propiedad `estado`, con uno de estos valor
 | `growing`   | Útil pero incompleta      |
 | `evergreen` | Terminada y confiable     |
 
-Así el estado aparece en el panel de Propiedades (con su selector) sin ensuciar la lista de tags. Filtrar por `estado: seed` te dice exactamente qué falta madurar.
+**ADR (ciclo de decisión)** — color morado:
+
+| Valor        | Significado                            |
+| ------------ | -------------------------------------- |
+| `proposed`   | Propuesta, aún no decidida             |
+| `accepted`   | Aceptada y vigente                     |
+| `rejected`   | Descartada                             |
+| `superseded` | Reemplazada por un ADR posterior       |
+| `deprecated` | Ya no se recomienda, sin sustituto aún |
+
+**Tareas (avance)** — color amarillo:
+
+| Valor         | Significado |
+| ------------- | ----------- |
+| `none`        | Sin estado  |
+| `open`        | Pendiente   |
+| `in-progress` | En curso    |
+| `done`        | Completada  |
+
+Así el estado aparece en el panel de Propiedades (con su selector) sin ensuciar la lista de tags. Filtrar por `status: seed` te dice exactamente qué falta madurar; los **botones de selección** muestran solo los valores del dominio de la carpeta (p. ej. en `010 - Inbox/task` solo `none/open/in-progress/done`).
 
 **Familia 4: `#tech/*` (opcional):** `#tech/angular`, `#tech/spring`, `#tech/azure`. Solo si de verdad vas a filtrar por tecnología. Como la carpeta ya te la da, suele ser redundante: **empezar sin esta familia**.
 
@@ -71,7 +93,7 @@ Así el estado aparece en el panel de Propiedades (con su selector) sin ensuciar
 3. **Máximo 3 niveles.** Un 4º nivel es señal de que quieres un enlace, no un tag.
 4. **No etiquetes lo obvio.** Una nota en `Angular/` no necesita `#angular`.
 5. **No crees un tag para algo que ya es una carpeta.**
-6. **Prefijo por familia** (`stack/`, `type/`) para que el panel de tags quede agrupado. El estado no es un tag: es la propiedad `estado`.
+6. **Prefijo por familia** (`stack/`, `type/`) para que el panel de tags quede agrupado. El estado no es un tag: es la propiedad `status`.
 
 ### 4. Ejemplo aplicado
 
@@ -86,7 +108,7 @@ Después:
 ```
 030 - Notas/ASP.NET/Health Check.md
 ---
-estado: growing
+status: growing
 tags:
   - stack/observabilidad
   - type/concept
@@ -96,5 +118,5 @@ updated: 2026-08-14
 ```
 
 - **Hogar:** `ASP.NET/` (su tecnología).
-- **Vistas:** aparece en `#stack/observabilidad`, en `#type/concept` y en `estado: growing`.
+- **Vistas:** aparece en `#stack/observabilidad`, en `#type/concept` y en `status: growing`.
 - **Enlaces:** lo enlazan `Health Checks.md` y `Observabilidad.md`.
