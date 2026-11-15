@@ -1,5 +1,5 @@
 ---
-estado: seed
+status: seed
 tags: [journal, type/reference]
 created: 2026-01-29
 updated: 2026-11-13
