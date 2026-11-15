@@ -1,5 +1,5 @@
 ---
-estado: seed
+status: seed
 tags:
   - type/concept
 created: 2026-08-15
@@ -23,6 +23,8 @@ En los [[ADR]] se mantiene un marco de trabajo, el cual impulsa la inmutabilidad
 - **REJECTED**
 - **SUPERSEDED**
 - **DEPRECATED**
+
+Estos valores se guardan en la propiedad `status` del frontmatter, la misma que usa el resto del vault (ver [[Convenciones]] § 8.1). En este vault, cada ADR es una nota en `030 - Notas/Arquitectura/ADRs/` con el tag `type/adr`.
  
 ---
 ## Formato de un ADR
@@ -35,7 +37,7 @@ La estructura usual es la siguiente:
 - **Opciones**: Las alternativas que evaluamos
 - **Decisión**: Lo que elegimos y por qué
 - **Consecuencias**: Impacto positivo y negativo
-- **Estado**: proposed, accepted, deprecated, superseded
+- **Estado**: `proposed`, `accepted`, `rejected`, `superseded`, `deprecated` (se guarda en la propiedad `status` del frontmatter)
 
 ---
 ## Referencias

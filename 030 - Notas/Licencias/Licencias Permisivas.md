@@ -1,5 +1,5 @@
 ---
-estado: seed
+status: seed
 tags:
   - type/concept
 created: 2025-04-05

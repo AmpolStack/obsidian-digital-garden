@@ -1,5 +1,5 @@
 ---
-estado: seed
+status: seed
 tags:
   - stack/seguridad
   - type/concept
