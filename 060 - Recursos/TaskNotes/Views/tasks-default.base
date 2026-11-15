@@ -45,6 +45,9 @@ formulas:
 views:
   - type: tasknotesTaskList
     name: Orden manual
+    filters:
+      and:
+        - file.ctime == "2026-11-14"
     groupBy:
       property: status
       direction: ASC

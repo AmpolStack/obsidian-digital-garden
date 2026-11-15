@@ -1,5 +1,5 @@
 ---
-estado: seed
+status: seed
 tags:
   - type/meeting
 created: "{{date:YYYY-MM-DD}}"

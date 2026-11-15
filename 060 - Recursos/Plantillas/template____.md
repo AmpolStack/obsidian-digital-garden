@@ -1,5 +1,5 @@
 ---
-estado: seed
+status: seed
 tags:
   - journal
 banner: "[[Pasted image 20260826024856.png]]"

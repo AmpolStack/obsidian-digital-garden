@@ -1,5 +1,5 @@
 ---
-estado: seed
+status: seed
 tags:
   - type/reference
 banner: https://i.pinimg.com/736x/75/6c/04/756c040655dec5570c5ddb73990c4ce5.jpg

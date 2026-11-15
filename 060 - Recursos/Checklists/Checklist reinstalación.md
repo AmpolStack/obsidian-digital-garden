@@ -1,5 +1,5 @@
 ---
-estado: seed
+status: seed
 tags:
   - type/checklist
 created: 2026-04-04

@@ -1,5 +1,5 @@
 ---
-estado: seed
+status: seed
 tags:
   - weekly
 created: "{{date:YYYY-MM-DD}}"

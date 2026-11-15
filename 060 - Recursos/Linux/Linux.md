@@ -1,5 +1,5 @@
 ---
-estado: seed
+status: seed
 tags:
   - type/moc
 banner: https://i.pinimg.com/736x/35/96/16/3596166ab7e479b46f5538a31d011c28.jpg

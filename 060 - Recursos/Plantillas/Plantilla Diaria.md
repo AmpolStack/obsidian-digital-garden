@@ -1,11 +1,12 @@
 ---
-estado: seed
+status: seed
 tags:
   - journal
 created: "{{date:YYYY-MM-DD}}"
 updated: "{{date:YYYY-MM-DD}}"
-banner: "radial-gradient(circle at 99% 42%, #600dde 0%, #80de0d96 100%)"
+banner: https://i.pinimg.com/1200x/c8/60/24/c8602423c802de3aa155651031f63c35.jpg
 author: Heyther
+banner_position: 22
 ---
 
 # Bitácora — {{date:YYYY-MM-DD}}

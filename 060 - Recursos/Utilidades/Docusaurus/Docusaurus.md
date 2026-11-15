@@ -1,5 +1,5 @@
 ---
-estado: seed
+status: seed
 tags:
   - type/moc
 created: 2026-03-13

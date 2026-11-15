@@ -1,5 +1,5 @@
 ---
-estado: seed
+status: seed
 tags:
   - type/reference
 created: 2025-10-23
