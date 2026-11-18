@@ -1,3 +1,5 @@
+formulas:
+  refDay: 'if(/^\d{4}-\d{2}-\d{2}$/.matches(this.file.basename), this.file.basename, today().format("YYYY-MM-DD"))'
 views:
   - type: tasknotesTaskList
     name: Completadas hoy
@@ -5,7 +7,7 @@ views:
       and:
         - file.hasTag("task")
         - completedDate.isEmpty() == false
-        - date(completedDate).format("YYYY-MM-DD") == today().format("YYYY-MM-DD")
+        - date(completedDate).format("YYYY-MM-DD") == formula.refDay
     order:
       - file.name
       - status
@@ -29,7 +31,7 @@ views:
                 - status != "done"
             - and:
                 - recurrence.isEmpty() == false
-                - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
+                - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(formula.refDay) != true
     order:
       - file.name
       - status
@@ -50,7 +52,7 @@ views:
         - file.ext == "md"
         - '!file.hasTag("task")'
         - '!file.hasTag("journal")'
-        - file.ctime.format("YYYY-MM-DD") == today().format("YYYY-MM-DD")
+        - file.ctime.format("YYYY-MM-DD") == formula.refDay
     order:
       - file.name
       - file.folder

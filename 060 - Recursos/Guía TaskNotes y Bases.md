@@ -2,7 +2,7 @@
 status: seed
 tags: [type/reference]
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-11-17
 author: Heyther
 icon: lucide-layout-dashboard
 ---
@@ -152,6 +152,8 @@ formulas:
 
 Fechas: `date(x)`, `today()`, `now()`, `.format("YYYY-MM-DD")`, `.isEmpty()`. Listas: `list(x)`, `.map(...)`, `.filter(...)`, `.contains(...)`, `.length`.
 
+> Si la vista se va a incrustar en notas diarias, **no uses `today()`** en los filtros de fecha: usa `formula.refDay` / `formula.refDate` (§4.6).
+
 ### 4.3 `properties` — nombres para mostrar
 
 ```yaml
@@ -198,6 +200,29 @@ views:
 - `order` = columnas de una tabla o propiedades de una tarjeta.
 - `sort` = lista de `{property, direction}` (`ASC`/`DESC`).
 - `groupBy` + `groupOrder` = agrupar y elegir el orden/visibilidad de los grupos.
+
+### 4.6 `this` y fechas relativas: el "hoy" de cada nota
+
+`today()` devuelve **el día en que se lee la vista**, no el día de la nota. Por eso, si incrustas una vista con `today()` en una nota diaria antigua, "hoy" sigue siendo la fecha actual y los resultados se ven mal (p. ej. "Notas creadas hoy" o "Completadas hoy" dejan de coincidir con ese día).
+
+La solución es usar **`this`** (la nota que contiene el `.base`) para sacar **su** fecha, con reserva a `today()` cuando el `.base` se abre suelto o en una nota que no es diaria. Se define una vez, al inicio del `.base`:
+
+```yaml
+formulas:
+  refDay: 'if(/^\d{4}-\d{2}-\d{2}$/.matches(this.file.basename), this.file.basename, today().format("YYYY-MM-DD"))'
+  refDate: 'date(formula.refDay)'
+```
+
+- **`refDay`** → la fecha como texto (`"2026-11-16"`). Úsalo al comparar con `.format("YYYY-MM-DD")` y en `.contains(...)`.
+- **`refDate`** → la misma fecha como objeto fecha. Úsalo en aritmética y comparaciones de fecha (`date(x) < formula.refDate`, `formula.refDate + "7 days"`).
+
+Claves del patrón:
+
+- `this.file.basename` es el nombre **sin** extensión (`"2026-11-16"`); ojo: `this.file.name` **sí** incluye `.md` (`"2026-11-16.md"`). De ahí el regex.
+- Si el `.base` se abre **suelto**, `this` es el propio archivo `.base` → el regex no casa → cae a `today()`. Nada se rompe.
+- En una nota que **no** se llama como una fecha (p. ej. `Start Here`), también cae a `today()`.
+
+> En resumen: **donde antes escribías `today()`, escribe `formula.refDay` / `formula.refDate`** en las vistas que incrustes en notas diarias. Los `.base` de este vault ya están actualizados así.
 
 ---
 
@@ -259,6 +284,16 @@ Opciones:
 
 Añade cada bloque dentro de `views:` de tu `.base`. Están probadas con la sintaxis de tus vistas actuales.
 
+> Estas recetas usan `formula.refDay` / `formula.refDate` (§4.6) para que "hoy" sea **el día de la nota** cuando el `.base` se incrusta en una nota diaria. Define estas dos fórmulas una vez al inicio de tu `.base`:
+>
+> ```yaml
+> formulas:
+>   refDay: 'if(/^\d{4}-\d{2}-\d{2}$/.matches(this.file.basename), this.file.basename, today().format("YYYY-MM-DD"))'
+>   refDate: 'date(formula.refDay)'
+> ```
+>
+> Si prefieres el comportamiento clásico (siempre la fecha actual), cambia `formula.refDay` por `today().format("YYYY-MM-DD")` y `formula.refDate` por `today()`.
+
 ### 7.1 Tareas de hoy
 
 ```yaml
@@ -270,10 +305,10 @@ Añade cada bloque dentro de `views:` de tu `.base`. Están probadas con la sint
       - or:
           - and:
               - due.isEmpty() == false
-              - date(due).format("YYYY-MM-DD") == today().format("YYYY-MM-DD")
+              - date(due).format("YYYY-MM-DD") == formula.refDay
           - and:
               - scheduled.isEmpty() == false
-              - date(scheduled).format("YYYY-MM-DD") == today().format("YYYY-MM-DD")
+              - date(scheduled).format("YYYY-MM-DD") == formula.refDay
   sort:
     - property: due
       direction: ASC
@@ -288,7 +323,7 @@ Añade cada bloque dentro de `views:` de tu `.base`. Están probadas con la sint
     and:
       - file.hasTag("task")
       - completedDate.isEmpty() == false
-      - date(completedDate).format("YYYY-MM-DD") == today().format("YYYY-MM-DD")
+      - date(completedDate).format("YYYY-MM-DD") == formula.refDay
   sort:
     - property: completedDate
       direction: DESC
@@ -308,7 +343,7 @@ Añade cada bloque dentro de `views:` de tu `.base`. Están probadas con la sint
               - status != "done"
           - and:
               - recurrence.isEmpty() == false
-              - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
+              - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(formula.refDay) != true
   sort:
     - property: due
       direction: ASC
@@ -324,7 +359,7 @@ Añade cada bloque dentro de `views:` de tu `.base`. Están probadas con la sint
       - file.hasTag("task")
       - status != "done"
       - due.isEmpty() == false
-      - date(due) < today()
+      - date(due) < formula.refDate
   sort:
     - property: due
       direction: ASC
@@ -340,8 +375,8 @@ Añade cada bloque dentro de `views:` de tu `.base`. Están probadas con la sint
       - file.hasTag("task")
       - status != "done"
       - due.isEmpty() == false
-      - date(due).format("YYYY-MM-DD") >= today().format("YYYY-MM-DD")
-      - date(due).format("YYYY-MM-DD") <= (today() + "7 days").format("YYYY-MM-DD")
+      - date(due).format("YYYY-MM-DD") >= formula.refDay
+      - date(due).format("YYYY-MM-DD") <= (formula.refDate + "7 days").format("YYYY-MM-DD")
   sort:
     - property: due
       direction: ASC
@@ -357,7 +392,7 @@ Añade cada bloque dentro de `views:` de tu `.base`. Están probadas con la sint
       - file.ext == "md"
       - '!file.hasTag("task")'
       - '!file.hasTag("journal")'
-      - file.ctime.format("YYYY-MM-DD") == today().format("YYYY-MM-DD")
+      - file.ctime.format("YYYY-MM-DD") == formula.refDay
   order:
     - file.name
     - file.folder
@@ -444,7 +479,7 @@ Luego se asigna igual: `timeEstimate: promedio`.
 
 - **`groupBy`** en `table`/`kanban`: la forma nativa de ver una distribución (p. ej. tareas por estado).
 - **Plugin `contribution-graph`** (ya instalado): mapa de calor para hábitos o constancia diaria.
-- **Plugin `dataview`** (ya instalado): tablas y bloques `dataviewjs` para gráficos a medida (más potente, pero más pesado y ya no es Bases).
+- **Plugin `dataview`** (instalado pero **desactivado**): tablas y bloques `dataviewjs` para gráficos a medida (más potente, pero más pesado y ya no es Bases). En este vault no se usa, así que está apagado para acelerar el arranque.
 - **Ejemplo en tu vault:** `060 - Recursos/TaskNotes/Views/pomodoro-stats.base` resume pomodoros con `summaries` (`Sum`) agrupados por día y mes. Es el patrón a copiar para "cuántas X por periodo".
 
 ---
@@ -466,9 +501,11 @@ La plantilla [[Plantilla Diaria]] incrusta tres vistas de `060 - Recursos/TaskNo
 ![[060 - Recursos/TaskNotes/Views/daily-dashboard.base#Notas creadas hoy]]
 ```
 
-- **Completadas hoy:** tareas con `completedDate` = hoy. Tarjetas con `banner`.
-- **Pendientes:** tareas abiertas (incluye recurrentes aún no hechas hoy).
-- **Notas creadas hoy:** notas `.md` creadas hoy, sin tareas ni el propio diario (`!file.hasTag("journal")`).
+- **Completadas hoy:** tareas con `completedDate` = la fecha de la nota. Tarjetas con `banner`.
+- **Pendientes:** tareas abiertas (incluye recurrentes aún no hechas ese día).
+- **Notas creadas hoy:** notas `.md` creadas ese día, sin tareas ni el propio diario (`!file.hasTag("journal")`).
+
+El "hoy" de estas vistas es **el día de la propia nota diaria**, no el día en que la abres (§4.6): al abrir la nota del 15 ves lo del 15, aunque hoy sea otra fecha. Se logra con la fórmula `refDay` de `daily-dashboard.base`.
 
 Todas usan el layout `cards` con portada `note.banner`. Para cambiarlas, edita `daily-dashboard.base` y se actualizan en todas las notas diarias.
 
@@ -483,7 +520,8 @@ Todas usan el layout `cards` con portada `note.banner`. Para cambiarlas, edita `
 | Error al empezar una línea con `!` | YAML lee `!` como una etiqueta | Entrecomilla: `'!file.hasTag("task")'` |
 | Falla al usar `date(x)` con campos vacíos | El campo no existe en esa nota | Guarda antes: `x.isEmpty() == false` |
 | `this` no encuentra nada | No hay nota contenedora (vista abierta suelta) | Úsalo solo en `.base` incrustados en una nota |
-| Mis cambios en `tasks-default.base` desaparecen | TaskNotes recrea las vistas por defecto si faltan | No las edites: **crea tu propio `.base`** |
+| "Hoy" muestra el día actual aunque abras una nota antigua | La vista usa `today()` en vez de la fecha de la nota | Usa `formula.refDay` / `formula.refDate` (§4.6) |
+| Mis cambios en los `.base` de TaskNotes desaparecen | TaskNotes recrea las vistas por defecto **si el archivo falta** (o al regenerarlas) | No borres esos archivos y, si se regeneran, vuelve a aplicar el patrón `refDay` (§4.6); para algo propio y estable, **crea tu propio `.base`** |
 | El `Average` sale muy bajo | Los vacíos cuentan como 0 | Resumen personalizado con `filter(value.isType("number"))` |
 
 ---
