@@ -14,6 +14,7 @@ Si bien [[arc42]] recomienda usar su [[Modelo de cajas negras y cajas blancas]] 
 En el, se tratarán componentes como:  (módulos, componentes, subsistemas, clases, interfaces, paquetes, bibliotecas, marcos, capas, particiones, niveles, funciones, macros, operaciones, estructuras de datos, …) así como sus dependencias (relaciones, asociaciones, …).
 
 ## Sobre la iteración
+
 En [[arc42]] no se especifica qué hacer cuando un sistema requiere de documentar más fuertemente un módulo interno, sin embargo tampoco desaconseja nada. En la realidad no es que se efectúe mucho esta practica, pero para proyectos donde es necesario documentar hasta lo más pequeño, es una practica usual replicar la estructura de [[arc42]] dentro de una subcarpeta, de un nombre por ejemplo `/services`, y esto lo nombro aquí porque es justamente este documento donde se elabora la indexación a esos servicios.
 
 En esos casos, se elabora la vista de bloques hasta los niveles *C1 y C2*, para elaborar los *C3* y *C4* dentro de esas iteraciones.
