@@ -1,23 +1,8 @@
 [
-  "cmenu-plugin",
   "pretty-properties",
-  "obsidian-linter",
-  "omnisearch",
-  "obsidian-dashing-cursor",
-  "obsidian-git",
   "homepage",
   "file-tree-alternative",
-  "obsidian-plugin-toc",
-  "dragger",
-  "obsidian-focus-mode",
-  "obsidian-excel-to-markdown-table",
-  "obsidian-style-settings",
-  "shiki-highlighter",
-  "table-editor-obsidian",
-  "clear-unused-images-plus",
   "contribution-graph",
-  "dataview",
-  "tasknotes",
-  "calendar",
-  "periodic-notes"
+  "lazy-plugins",
+  "dataview"
 ]

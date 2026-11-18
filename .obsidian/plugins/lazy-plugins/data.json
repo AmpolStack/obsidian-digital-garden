@@ -1,0 +1,77 @@
+{
+  "dualConfigs": false,
+  "showConsoleLog": false,
+  "desktop": {
+    "shortDelaySeconds": 5,
+    "longDelaySeconds": 15,
+    "delayBetweenPlugins": 40,
+    "defaultStartupType": null,
+    "showDescriptions": true,
+    "enableDependencies": false,
+    "plugins": {
+      "homepage": {
+        "startupType": "instant"
+      },
+      "file-tree-alternative": {
+        "startupType": "instant"
+      },
+      "pretty-properties": {
+        "startupType": "instant"
+      },
+      "contribution-graph": {
+        "startupType": "instant"
+      },
+      "tasknotes": {
+        "startupType": "short"
+      },
+      "omnisearch": {
+        "startupType": "short"
+      },
+      "obsidian-git": {
+        "startupType": "short"
+      },
+      "obsidian-style-settings": {
+        "startupType": "short"
+      },
+      "calendar": {
+        "startupType": "short"
+      },
+      "periodic-notes": {
+        "startupType": "short"
+      },
+      "obsidian-linter": {
+        "startupType": "long"
+      },
+      "shiki-highlighter": {
+        "startupType": "long"
+      },
+      "table-editor-obsidian": {
+        "startupType": "long"
+      },
+      "obsidian-plugin-toc": {
+        "startupType": "long"
+      },
+      "dragger": {
+        "startupType": "long"
+      },
+      "obsidian-excel-to-markdown-table": {
+        "startupType": "long"
+      },
+      "clear-unused-images-plus": {
+        "startupType": "long"
+      },
+      "cmenu-plugin": {
+        "startupType": "disabled"
+      },
+      "dataview": {
+        "startupType": "instant"
+      },
+      "obsidian-focus-mode": {
+        "startupType": "disabled"
+      },
+      "pixel-pet": {
+        "startupType": "disabled"
+      }
+    }
+  }
+}
