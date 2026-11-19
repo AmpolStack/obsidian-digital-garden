@@ -24,7 +24,8 @@ https://docs.arc42.org/examples/overview-example-3/
 
 ---
 ### 1.2 Objetivos de calidad
-En el se definen los objetivos relacionados a la calidad del proyecto, no relacionados con la motivación si no que funcionan más bien como *KPIs* los cuales serán métricas de éxito en el proyecto.
+
+En el se definen los [[Requisitos de calidad obligatorios]] relacionados a la calidad del proyecto, no relacionados con la motivación si no que funcionan más bien como *KPIs* los cuales serán métricas de éxito en el proyecto.
 
 > Por lo general, **se recomiendan 3, pero el máximo es de 5**, ya que el objetivo de esta sección es ir al grano se desaconsejan más
 
