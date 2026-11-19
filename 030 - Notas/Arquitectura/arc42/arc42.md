@@ -1,13 +1,12 @@
 ---
 status: evergreen
-tags:
-  - type/reference
-  - type/architecture
+tags: [type/reference, type/architecture]
 created: 2026-11-14
-updated: 2026-11-15
+updated: 2026-11-18
 banner: https://i.pinimg.com/1200x/9e/94/78/9e94780eb24b85222fdc2d2ac4998890.jpg
 banner_position: 60
 ---
+
 ***Arc42*** es un *framework* o marco de trabajo documental enfocado en comunicar la arquitectura de software y de sistemas, esta es transversal a las herramientas usadas, no depende ni de las integraciones, el tamaño del proyecto, o la metodología de trabajo.
 
 Hoy día es un estándar en la industria porque **combina estrategias de recolección de antecedentes formales** (como las que permite *TOGAF* con *ADM*, *Zachman* y demás) con una estructura clara y sencilla en el ámbito documental, la cual está más adaptada a los métodos agiles y formas de trabajar hoy día.
@@ -36,6 +35,8 @@ Por ejemplo, si un proyecto muy grande y robusto necesita expresar y definir la 
 ---
 ## Estructura
 Como se dijo anteriormente *arc42* no es más que un marco de trabajo documental, es decir, una guía sobre cómo modelar la arquitectura para su presentación al público (que pueden ser los dueños del proyecto, los usuarios, empleados...etc).
+
+![[Pasted image 20261118223129.png]]
 
 Esto lo logra mediante una estructura distribuida de la siguiente forma:
 1. **[[Introducción y objetivos]]:** Metas del negocio y de la arquitectura, junto con los objetivos de calidad.
