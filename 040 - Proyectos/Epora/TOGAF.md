@@ -2,11 +2,12 @@
 estado: growing
 tags:
   - type/project
-banner: "[[banner-black.png]]"
 version: "5.0"
 github: github.com/epora-erp
 created: 2026-10-20
 updated: 2026-10-27
+icon: "[[logo.png]]"
+banner: "#6600ff"
 ---
 
 # Documento Fundacional de Arquitectura, Epora
