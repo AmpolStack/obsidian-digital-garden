@@ -2,8 +2,7 @@
   "hiddenProperties": [
     "cover",
     "banner",
-    "banner_position",
-    "banner_fade"
+    "banner_position"
   ],
   "markdownProperties": [],
   "propertyPillColors": {},

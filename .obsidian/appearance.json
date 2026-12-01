@@ -2,10 +2,10 @@
   "accentColor": "#811fd1",
   "cssTheme": "",
   "enabledCssSnippets": [
-    "true-black",
     "like-deepseek-tables",
-    "banner-fade",
-    "code-field"
+    "code-field",
+    "true-black",
+    "banner-fade"
   ],
   "baseFontSize": 10,
   "baseFontSizeAction": true,
