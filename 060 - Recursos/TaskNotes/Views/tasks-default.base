@@ -2,8 +2,8 @@ filters:
   and:
     - file.hasTag("task")
 formulas:
-  refDay: 'if(/^\d{4}-\d{2}-\d{2}$/.matches(this.file.basename), this.file.basename, today().format("YYYY-MM-DD"))'
-  refDate: 'date(formula.refDay)'
+  refDay: if(/^\d{4}-\d{2}-\d{2}$/.matches(this.file.basename), this.file.basename, today().format("YYYY-MM-DD"))
+  refDate: date(formula.refDay)
   priorityWeight: if(priority=="none",0,if(priority=="low",1,if(priority=="normal",2,if(priority=="high",3,-1))))
   daysUntilDue: if((due.isEmpty() == false), ((number(date(due)) - number(formula.refDate)) / 86400000).floor(), null)
   dueIn: if(due.isEmpty(), "", if(formula.daysUntilDue == 0, "Hoy", if(formula.daysUntilDue > 0, (if((formula.daysUntilDue) == 1, (if((formula.daysUntilDue) >= 10000 || (formula.daysUntilDue) <= -10000, ("" + (formula.daysUntilDue)).replace(/\B(?=(\d{3})+(?!\d))/g, "."), ("" + (formula.daysUntilDue))) + " día"), (if((formula.daysUntilDue) >= 10000 || (formula.daysUntilDue) <= -10000, ("" + (formula.daysUntilDue)).replace(/\B(?=(\d{3})+(?!\d))/g, "."), ("" + (formula.daysUntilDue))) + " días"))), (if((formula.daysUntilDue * -1) == 1, (if((formula.daysUntilDue * -1) >= 10000 || (formula.daysUntilDue * -1) <= -10000, ("" + (formula.daysUntilDue * -1)).replace(/\B(?=(\d{3})+(?!\d))/g, "."), ("" + (formula.daysUntilDue * -1))) + " día de retraso"), (if((formula.daysUntilDue * -1) >= 10000 || (formula.daysUntilDue * -1) <= -10000, ("" + (formula.daysUntilDue * -1)).replace(/\B(?=(\d{3})+(?!\d))/g, "."), ("" + (formula.daysUntilDue * -1))) + " días de retraso"))))))
@@ -47,9 +47,6 @@ formulas:
 views:
   - type: tasknotesTaskList
     name: Orden manual
-    filters:
-      and:
-        - file.ctime == "2026-11-14"
     groupBy:
       property: status
       direction: ASC
@@ -71,9 +68,6 @@ views:
         direction: DESC
   - type: tasknotesTaskList
     name: Todas las tareas
-    filters:
-      and:
-        - completedDate == "2026-11-14"
     order:
       - status
       - priority
