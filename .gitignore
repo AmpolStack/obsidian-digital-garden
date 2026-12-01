@@ -4,6 +4,10 @@
 
 # Obsidian caches
 .obsidian/plugins/obsidian-git/data.json
+.obsidian/plugins/obsidian-git/obsidian_askpass.sh
+
+# Local dashboard backups
+.dashboard-backup/
 
 # Windows
 Thumbs.db
