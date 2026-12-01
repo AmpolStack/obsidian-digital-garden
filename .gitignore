@@ -9,6 +9,10 @@
 # Local dashboard backups
 .dashboard-backup/
 
+# Obsidian trash / Syncthing metadata (local)
+.trash/
+.stfolder/
+
 # Windows
 Thumbs.db
 Desktop.ini
