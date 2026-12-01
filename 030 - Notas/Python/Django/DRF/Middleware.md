@@ -61,7 +61,7 @@ def mi_middleware(get_response):
 - CORS (con `django-cors-headers`).
 - Detectar mantenimiento.
 
-### [[Middleware]] vs [[Decoradores]]
+### [[030 - Notas/Python/Django/DRF/Middleware]] vs [[Decoradores]]
 - **Decorador**: aplica a una vista específica.
 - **Middleware**: aplica a todas las vistas del proyecto.
 
